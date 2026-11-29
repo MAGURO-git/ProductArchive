@@ -218,7 +218,9 @@ M.G.R Tech Creations の販売物全般
 
 ### 5. クレジット表記
 
-© M.G.R
+© M.G.R Tech Creations
+
+（短縮形：© M.G.R）
 
 ### 6. 推奨するハッシュタグ
 
