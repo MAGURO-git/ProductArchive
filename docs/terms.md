@@ -1,6 +1,6 @@
 # 利用規約
 
-このページは、ショップ共通の「M.G.R Tech Creations の販売物全般利用規約」（ver.20260805）の全文です。
+このページは、ショップ共通の「M.G.R Tech Creations の販売物全般利用規約」（ver.20261129）の全文です。
 
 !!! info "PDF 版について"
     同じ内容の PDF を [Google Drive](https://drive.google.com/drive/folders/1pLcx18DQoFpwCZh_F2Y6LUG_pOl5QvFB?usp=drive_link) で公開しています。**記載に差異がある場合は PDF 版が優先します。**
@@ -232,4 +232,4 @@ M.G.R Tech Creations の販売物全般
 
 ### 8. 利用規約のバージョン
 
-ver.20260805
+ver.20261129
