@@ -36,7 +36,7 @@
 | 制作時 SDK | Worlds SDK 3（2024年3月対応当時） |
 | ワールド容量 | 約65MB |
 | 必須アセット | [VizVid](https://github.com/JLChnToZ/VVMW)（詳細は[導入](install.md)） |
-| プラットフォーム | PC 専用（Quest 実機での動作確認は行っていません） |
+| プラットフォーム | PC 専用 |
 
 ## ご購入・導入前の確認事項
 
