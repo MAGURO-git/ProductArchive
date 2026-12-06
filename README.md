@@ -14,10 +14,11 @@ BOOTHショップ「[M.G.R Tech Creations](https://maguro-vrc.booth.pm/)」で�
 | Apartment for VRC | [マニュアル](https://maguro-git.github.io/ProductArchive/apartment/) |
 | ハンドグレネードギミック | [マニュアル](https://maguro-git.github.io/ProductArchive/hand-grenade/) |
 | 無人航空機 / UAV | [マニュアル](https://maguro-git.github.io/ProductArchive/uav/) |
+| Light Set | [マニュアル](https://maguro-git.github.io/ProductArchive/light-set/) |
 | Staff Bridge System | [マニュアル](https://maguro-git.github.io/ProductArchive/staff-bridge-system/) |
 
 マニュアルが未整備の製品は、更新履歴のみ[サイト](https://maguro-git.github.io/ProductArchive/)に掲載しています。
 
 ## お問い合わせ
 
-不具合や不明点は、[BOOTH](https://maguro-vrc.booth.pm/) のメッセージ機能からご連絡ください。
+不具合や不明点は、[BOOTH](https://maguro-vrc.booth.pm/) のメッセージ機能からご連絡ください。基本的なVRChat / Unityの操作方法についてはご案内していません。

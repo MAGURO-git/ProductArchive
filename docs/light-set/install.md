@@ -1,18 +1,18 @@
 # 導入
 
-Unity プロジェクトへのインポートおよびシーンへの配置手順です。[仕様](index.md)を確認してから始めてください。
+Unityプロジェクトへのインポートおよびシーンへの配置手順です。[仕様](index.md)を確認してから始めてください。
 
 <div class="step-container" markdown="1">
 
 <div class="step-item" markdown="1">
 <div class="step-item-head">
 <span class="step-num">STEP 1</span>
-<h3>unitypackage をインポートする</h3>
+<h3>unitypackageをインポートする</h3>
 </div>
 <div class="step-body" markdown="1">
 
-BOOTH からダウンロードした unitypackage を Unity プロジェクトへインポートします。
-`Assets/` 配下にモデル・テクスチャ・Prefab が展開されます。
+BOOTHからダウンロードしたunitypackageをUnityプロジェクトへインポートします。
+`Assets/` 配下にモデル・テクスチャ・Prefabが展開されます。
 
 </div>
 </div>
@@ -20,12 +20,12 @@ BOOTH からダウンロードした unitypackage を Unity プロジェクト�
 <div class="step-item" markdown="1">
 <div class="step-item-head">
 <span class="step-num">STEP 2</span>
-<h3>照明 Prefab をシーンに配置する</h3>
+<h3>照明Prefabをシーンに配置する</h3>
 </div>
 <div class="step-body" markdown="1">
 
-Project ウィンドウからお好みの照明 Prefab を Scene または Hierarchy にドラッグ＆ドロップして配置します。
-天井面や壁面に合わせて Transform（Position / Rotation）を調整してください。
+Projectウィンドウからお好みの照明PrefabをSceneまたはHierarchyにドラッグ＆ドロップして配置します。
+天井面や壁面に合わせてTransform（Position / Rotation）を調整してください。
 
 </div>
 </div>
@@ -37,7 +37,7 @@ Project ウィンドウからお好みの照明 Prefab を Scene または Hiera
 </div>
 <div class="step-body" markdown="1">
 
-Prefab 内に含まれる `Light` コンポーネントを選択し、Inspector からお好みの設定に変更します。
+Prefab内に含まれる `Light` コンポーネントを選択し、Inspectorからお好みの設定に変更します。
 
 - **Mode**: `Baked`（推奨）または `Mixed`
 - **Color**: 昼光色、温白色、電球色など部屋の雰囲気に合わせて調整
@@ -54,7 +54,7 @@ Prefab 内に含まれる `Light` コンポーネントを選択し、Inspector 
 </div>
 <div class="step-body" markdown="1">
 
-配置した照明オブジェクトを Static（Contribute GI / Lightmap Static）に設定し、Unity 標準のライトマッパーまたは Bakery でライティングをベイクします。
+配置した照明オブジェクトをStatic（Contribute GI / Lightmap Static）に設定し、Unity標準のライトマッパーまたはBakeryでライティングをベイクします。
 
 </div>
 </div>

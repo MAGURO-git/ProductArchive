@@ -55,6 +55,12 @@ BOOTHショップ **[M.G.R Tech Creations](https://maguro-vrc.booth.pm/)** で�
 </div>
 
 <div class="product-card" markdown>
+### [Light Set](light-set/index.md)
+
+<span class="badge badge--vrc">VRChat Asset</span>
+</div>
+
+<div class="product-card" markdown>
 [![Staff Bridge System](staff-bridge-system/images/thumbnail.jpg){ .product-icon }](staff-bridge-system/index.md)
 
 ### [Staff Bridge System](staff-bridge-system/index.md)
@@ -72,6 +78,6 @@ BOOTHショップ **[M.G.R Tech Creations](https://maguro-vrc.booth.pm/)** で�
 
 ## お問い合わせ
 
-製品の不具合や不明点は、**BOOTH のメッセージ機能**からご連絡ください。基本的な VRChat / Unity の操作方法についてはご案内していません。
+製品の不具合や不明点は、**BOOTHのメッセージ機能**からご連絡ください。基本的なVRChat / Unityの操作方法についてはご案内していません。
 
 ショップ: <https://maguro-vrc.booth.pm/>

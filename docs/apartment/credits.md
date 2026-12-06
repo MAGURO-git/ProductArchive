@@ -6,7 +6,7 @@
 
 **Mtree - Tree Creation**（同梱先: `MGR/Apartment/EXTRA/Mtree`）
 
-2020 © by Maxime. 次のファイルは Creative Commons Attribution-ShareAlike 4.0 International で提供されています。
+2020 © by Maxime. 次のファイルはCreative Commons Attribution-ShareAlike 4.0 Internationalで提供されています。
 
 - `Mtree/Shaders/Legacy/Leaves.shader`
 - `Mtree/Shaders/Legacy/Bark.shader`

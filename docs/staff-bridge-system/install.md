@@ -13,7 +13,7 @@
 
 VCC / ALCOMから [FukuroUdon](https://github.com/mimyquality/FukuroUdon)（`com.mimylab.fukuroudon`）を追加してください。**インカムを使わない場合も必要です。** 日本語表示用のフォントは依存パッケージとして一緒に入ります。
 
-`Assets/TextMesh Pro/` が無い場合は、**Window > TextMeshPro > Import TMP Essential Resources** を実行してください。 <span id="tmp-essentials"></span>
+`Assets/TextMesh Pro/` が無い場合は、**Window > TextMeshPro > Import TMP Essential Resources**を実行してください。 <span id="tmp-essentials"></span>
 
 </div>
 </div>
@@ -21,7 +21,7 @@ VCC / ALCOMから [FukuroUdon](https://github.com/mimyquality/FukuroUdon)（`com
 <div class="step-item" markdown="1">
 <div class="step-item-head">
 <span class="step-num">STEP 2</span>
-<h3>unitypackage をインポートする</h3>
+<h3>unitypackageをインポートする</h3>
 </div>
 <div class="step-body" markdown="1">
 
@@ -38,7 +38,7 @@ VCC / ALCOMから [FukuroUdon](https://github.com/mimyquality/FukuroUdon)（`com
 </div>
 <div class="step-body" markdown="1">
 
-メニューバーの **Tools > MGR > Staff Bridge System > セットアップ・カスタマイズ** を開きます。
+メニューバーの**Tools > MGR > Staff Bridge System > セットアップ・カスタマイズ** を開きます。
 先頭に前提パッケージの不足が表示された場合は、「導入ページを開く」から追加してください。
 
 ![セットアップページ](images/setup-tab.png)
@@ -88,28 +88,28 @@ VCC / ALCOMから [FukuroUdon](https://github.com/mimyquality/FukuroUdon)（`com
 
 | ボタン | 内容 |
 |---|---|
-| スタッフ切替スイッチ | 押すと自分がスタッフ ON/OFF になるスイッチ |
+| スタッフ切替スイッチ | 押すと自分がスタッフON/OFFになるスイッチ |
 | スタッフ専用スイッチ | スタッフだけが操作できるスイッチ（スタッフ以外が押すと拒否メッセージが出る） |
 | スタッフゲート | スタッフだけ通れる壁 |
 | 頭上マーカー | スタッフの頭上に出す目印。置き場所は問いません（実行中は自動で頭上へ移動します） |
 | 在室スタッフ一覧ボード | 入室中のスタッフ名を表示するボード |
-| 共有タイマーボード | 共有タイマーの残り時間を表示するボード。見出しは配置後に Inspector で変えられる |
-| ログボード | SBS に起きたことを時刻順に流すボード。板のボタンで種別を絞り、過去へさかのぼれる |
+| 共有タイマーボード | 共有タイマーの残り時間を表示するボード。見出しは配置後にInspectorで変えられる |
+| ログボード | SBSに起きたことを時刻順に流すボード。板のボタンで種別を絞り、過去へさかのぼれる |
 
 ## 既存オブジェクトをスタッフ限定にする { #staff-only-existing }
 
-Hierarchyでオブジェクトを選択し、右クリック > **GameObject > MGR > Staff Bridge System** から選びます。
+Hierarchyでオブジェクトを選択し、右クリック > **GameObject > MGR > Staff Bridge System**から選びます。
 
 | メニュー | 動作 |
 |---|---|
-| スタッフだけ見えるようにする > **Renderer・Collider 制御（標準）** | 自分の見た目・当たり判定を切り替える（音などは継続） |
-| スタッフだけ見えるようにする > **GameObject.SetActive 制御（丸ごと）** | オブジェクトを丸ごと非アクティブにする（音の再生なども停止） |
-| スタッフ以外だけ見えるようにする（スタッフには隠す） > **Renderer・Collider 制御（標準）** | 上記の逆。スタッフのときだけ見た目・当たり判定を隠す |
-| スタッフ以外だけ見えるようにする（スタッフには隠す） > **GameObject.SetActive 制御（丸ごと）** | 上記の逆。スタッフのときだけ丸ごと非アクティブにする |
-| **スタッフだけ押せるボタンにする** | 既存のインタラクトをスタッフ限定にする（Collider が無い場合は BoxCollider を自動で追加） |
-| **スタッフだけ通れる壁（ゲート）にする** | スタッフ以外だけを通さない壁にする（Collider が無い場合は BoxCollider を自動で追加） |
+| スタッフだけ見えるようにする > **Renderer・Collider制御（標準）** | 自分の見た目・当たり判定を切り替える（音などは継続） |
+| スタッフだけ見えるようにする > **GameObject.SetActive制御（丸ごと）** | オブジェクトを丸ごと非アクティブにする（音の再生なども停止） |
+| スタッフ以外だけ見えるようにする（スタッフには隠す） > **Renderer・Collider制御（標準）** | 上記の逆。スタッフのときだけ見た目・当たり判定を隠す |
+| スタッフ以外だけ見えるようにする（スタッフには隠す） > **GameObject.SetActive制御（丸ごと）** | 上記の逆。スタッフのときだけ丸ごと非アクティブにする |
+| **スタッフだけ押せるボタンにする** | 既存のインタラクトをスタッフ限定にする（Colliderが無い場合はBoxColliderを自動で追加） |
+| **スタッフだけ通れる壁（ゲート）にする** | スタッフ以外だけを通さない壁にする（Colliderが無い場合はBoxColliderを自動で追加） |
 
-同じ項目は **Tools > MGR > Staff Bridge System > 選択オブジェクトに追加** からも実行できます。
+同じ項目は**Tools > MGR > Staff Bridge System > 選択オブジェクトに追加** からも実行できます。
 
 2つの制御方法の違いは [設定リファレンス](reference.md#staff-only-objects) を参照してください。
 

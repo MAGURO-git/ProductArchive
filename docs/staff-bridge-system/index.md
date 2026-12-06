@@ -37,9 +37,9 @@ VRChatワールド用のイベント運営支援ギミック一式です。テ�
 | 項目 | 内容 |
 |---|---|
 | Unity | 2022.3.22f1 |
-| VRChat SDK | Worlds SDK 3.10.x 以降 |
-| FukuroUdon | [FukuroUdon](https://github.com/mimyquality/FukuroUdon)（**必須**・動作確認済み 3.19.5） |
-| プラットフォーム | PC 専用（Quest 実機での動作確認は行っていません） |
+| VRChat SDK | Worlds SDK 3（3.10.x以降） |
+| FukuroUdon | [FukuroUdon](https://github.com/mimyquality/FukuroUdon)（**必須**・動作確認済み3.19.5） |
+| プラットフォーム | PC専用（Quest実機での動作確認は行っていません） |
 
 FukuroUdonはVCC / ALCOMから導入できます。詳しくは [導入](install.md) を参照してください。
 
@@ -59,7 +59,7 @@ FukuroUdonはVCC / ALCOMから導入できます。詳しくは [導入](install
 - **利用規約・ライセンス**:
   本製品には専用の規約が適用されます。詳細は [Staff Bridge System 利用規約（PDF）](https://drive.google.com/file/d/1udZaWP37aN14rFh5DS4WfA0J7ZAQSaax/view?usp=sharing) をご確認ください。個人版（P）とチーム版（T）のライセンス区分については [よくある質問（FAQ）](faq.md) をご確認ください。
 
-## ドキュメントの読み進めかた
+## ドキュメントの読み進め方
 
 あなたの役割や目的に合わせてガイドをご案内します。
 

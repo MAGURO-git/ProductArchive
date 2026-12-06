@@ -1,17 +1,17 @@
 # 導入
 
-Unity プロジェクトへのインポートおよびシーンへの配置手順です。[仕様](index.md)を確認してから始めてください。
+Unityプロジェクトへのインポートおよびシーンへの配置手順です。[仕様](index.md)を確認してから始めてください。
 
 <div class="step-container" markdown="1">
 
 <div class="step-item" markdown="1">
 <div class="step-item-head">
 <span class="step-num">STEP 1</span>
-<h3>unitypackage をインポートする</h3>
+<h3>unitypackageをインポートする</h3>
 </div>
 <div class="step-body" markdown="1">
 
-BOOTH からダウンロードした unitypackage を Unity プロジェクトへインポートします。
+BOOTHからダウンロードしたunitypackageをUnityプロジェクトへインポートします。
 `Assets/` 配下にモデル・テクスチャ・Prefab・アニメーションクリップが展開されます。
 
 </div>
@@ -20,12 +20,12 @@ BOOTH からダウンロードした unitypackage を Unity プロジェクト�
 <div class="step-item" markdown="1">
 <div class="step-item-head">
 <span class="step-num">STEP 2</span>
-<h3>Prefab をシーンに配置する</h3>
+<h3>Prefabをシーンに配置する</h3>
 </div>
 <div class="step-body" markdown="1">
 
-Project ウィンドウから UAV の Prefab を Scene または Hierarchy にドラッグ＆ドロップして配置します。
-お好みの位置や向きに Transform を調整してください。
+ProjectウィンドウからUAVのPrefabをSceneまたはHierarchyにドラッグ＆ドロップして配置します。
+お好みの位置や向きにTransformを調整してください。
 
 </div>
 </div>
@@ -40,9 +40,9 @@ Project ウィンドウから UAV の Prefab を Scene または Hierarchy に�
 機体にはプロペラ回転やランディングギア（着陸脚）格納のアニメーションが含まれています。
 
 - **自動ループ再生**:
-  同梱の Animator Controller を Prefab の Animator コンポーネントに割り当てておくことで、Play モード時に自動的にアニメーションがループ再生されます。
-- **Timeline での制御**:
-  Unity Timeline やアニメーションイベントから再生タイミングを制御することも可能です。
+  同梱のAnimator ControllerをPrefabのAnimatorコンポーネントに割り当てておくことで、Playモード時に自動的にアニメーションがループ再生されます。
+- **Timelineでの制御**:
+  Unity Timelineやアニメーションイベントから再生タイミングを制御することもできます。
 
 </div>
 </div>
@@ -54,7 +54,7 @@ Project ウィンドウから UAV の Prefab を Scene または Hierarchy に�
 </div>
 <div class="step-body" markdown="1">
 
-VRChat ワールドに設置してプレイヤーが乗ったり触れたりできるようにする場合は、機体の形状に合わせて `Box Collider` や `Mesh Collider`（Convex 推奨）を適宜追加してください。
+VRChatワールドに設置してプレイヤーが乗ったり触れたりできるようにする場合は、機体の形状に合わせて `Box Collider` や `Mesh Collider`（Convex推奨）を適宜追加してください。
 
 </div>
 </div>
