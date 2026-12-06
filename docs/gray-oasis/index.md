@@ -17,7 +17,7 @@
 - [通常版（Bakeryベイク）](https://vrchat.com/home/world/wrld_a62dd01c-80ad-4bf6-a651-166a0a395482)
 - [ビルトインライトマッパー版](https://vrchat.com/home/world/wrld_00fab39d-75bb-4b3f-b7a5-c948db3edf61)
 
-## ギミック
+## 主なギミック { #_2 }
 
 ワールド内に設定されている主なギミックです。別途導入が必要なものは、取得元を併記しています。それ以外は商品データにあらかじめ組み込まれています。
 
