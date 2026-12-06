@@ -219,9 +219,30 @@
   display: grid;
   /* rem はテーマ側で 1rem = 20px になっているため、列幅は px で指定する。
      本文カラム幅では3列、スマートフォンでは2列に落ちる。 */
-  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
-  gap: 0.7rem;
+  grid-template-columns: repeat(auto-fill, minmax(176px, 1fr));
+  /* 余白は 8px の倍数。列 16px、行 24px。 */
+  gap: 24px 16px;
   margin: 1em 0;
+}
+
+/* 幅 480px 以下は 2 列に固定する。製品名が 2 行になっても次の行の位置が揃うよう、
+   製品名は 2 行ぶんの高さを確保する。 */
+@media screen and (max-width: 480px) {
+  .md-typeset .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px 8px;
+  }
+
+  .md-typeset .product-card h3 {
+    min-height: 48px;
+  }
+}
+
+/* カード内の縦の間隔は 8px で統一する。 */
+.md-typeset .product-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
 }
 
 .md-typeset .product-card > * {
@@ -243,16 +264,47 @@
 
 /* 見出しの縦線は節の切れ目を示すためのもの。カード内では邪魔になるので外す。 */
 .md-typeset .product-card h3 {
-  margin-top: 0.4em;
-  font-size: 0.8rem;
+  font-size: 16px;
   font-weight: 700;
-  line-height: 1.4;
+  line-height: 24px;
   padding-left: 0;
   border-left: none;
 }
 
-.md-typeset .product-card .badge {
-  margin-top: 0.25em;
+/* 種別バッジと対応環境ラベルは、どちらも高さ 24px、文字 13px / 16px。
+   種別は塗り、対応環境は枠線のみにして、2 行の役割を色と枠で分ける。 */
+.md-typeset .product-card > p:has(> .badge),
+.md-typeset .product-card .product-env {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  line-height: 16px;
+}
+
+/* 枠のみの種別バッジは、枠が薄く背景との差が 3 未満になるので、文字と同じ濃さにする。 */
+.md-typeset .product-card .badge:not(.badge--vrc) {
+  border-color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .product-card .badge,
+.md-typeset .product-card .env-label {
+  box-sizing: border-box;
+  min-height: 24px;
+  padding: 3px 8px;
+  font-size: 13px;
+  line-height: 16px;
+  vertical-align: baseline;
+}
+
+.md-typeset .product-card .env-label {
+  display: inline-block;
+  border: 1px solid var(--md-default-fg-color--light);
+  border-radius: 12px;
+  color: var(--md-default-fg-color--light);
+  /* カードより長いラベル（Staff Bridge System の SDK 表記）は枠の中で折り返す。
+     1 行で 24px、2 行で 40px（どちらも 8 の倍数）。 */
+  max-width: 100%;
+  overflow-wrap: anywhere;
 }
 
 /* 図をクリックで画面いっぱいに出す。本文の幅では図の中の識別子が読めないため。

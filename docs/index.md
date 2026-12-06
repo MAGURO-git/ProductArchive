@@ -12,6 +12,8 @@ BOOTHショップ **[M.G.R Tech Creations](https://maguro-vrc.booth.pm/)** で�
 ### [GRAY OASIS](gray-oasis/index.md)
 
 <span class="badge badge--vrc">VRChat World</span>
+
+<div class="product-env"><span class="env-label">PC</span><span class="env-label">Worlds SDK 3</span></div>
 </div>
 
 <div class="product-card" markdown>
@@ -20,6 +22,8 @@ BOOTHショップ **[M.G.R Tech Creations](https://maguro-vrc.booth.pm/)** で�
 ### [Japan Classroom](japan-classroom/index.md)
 
 <span class="badge badge--vrc">VRChat World</span>
+
+<div class="product-env"><span class="env-label">PC</span><span class="env-label">Worlds SDK 3</span></div>
 </div>
 
 <div class="product-card" markdown>
@@ -28,6 +32,8 @@ BOOTHショップ **[M.G.R Tech Creations](https://maguro-vrc.booth.pm/)** で�
 ### [SF-ROOM for VRC](sf-room/index.md)
 
 <span class="badge badge--vrc">VRChat World</span>
+
+<div class="product-env"><span class="env-label">PC</span><span class="env-label">Worlds SDK 3</span></div>
 </div>
 
 <div class="product-card" markdown>
@@ -36,6 +42,8 @@ BOOTHショップ **[M.G.R Tech Creations](https://maguro-vrc.booth.pm/)** で�
 ### [Apartment for VRC](apartment/index.md)
 
 <span class="badge badge--vrc">VRChat World</span>
+
+<div class="product-env"><span class="env-label">PC</span><span class="env-label">Worlds SDK 3</span></div>
 </div>
 
 <div class="product-card" markdown>
@@ -44,6 +52,8 @@ BOOTHショップ **[M.G.R Tech Creations](https://maguro-vrc.booth.pm/)** で�
 ### [ハンドグレネードギミック](hand-grenade/index.md)
 
 <span class="badge badge--vrc">VRChat Avatar</span>
+
+<div class="product-env"><span class="env-label">Avatars SDK 3.x</span></div>
 </div>
 
 <div class="product-card" markdown>
@@ -52,6 +62,8 @@ BOOTHショップ **[M.G.R Tech Creations](https://maguro-vrc.booth.pm/)** で�
 ### [無人航空機 / UAV](uav/index.md)
 
 <span class="badge">Unity 3D Model</span>
+
+<div class="product-env"><span class="env-label">Unity 2022.3.22f1</span></div>
 </div>
 
 <div class="product-card" markdown>
@@ -60,6 +72,8 @@ BOOTHショップ **[M.G.R Tech Creations](https://maguro-vrc.booth.pm/)** で�
 ### [Staff Bridge System](staff-bridge-system/index.md)
 
 <span class="badge badge--vrc">VRChat World</span>
+
+<div class="product-env"><span class="env-label">PC</span><span class="env-label">Worlds SDK 3（3.10.x以降）</span></div>
 </div>
 
 </div>
