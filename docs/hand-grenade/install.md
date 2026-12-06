@@ -1,6 +1,11 @@
 # 導入
 
-Modular Avatarを使用したアバターへの導入手順です。[必要環境](index.md)を確認してから始めてください。
+Modular Avatarを使用したアバターへの導入手順です。
+
+## 準備するもの
+
+- [必要環境](index.md)を満たしたアバタープロジェクト（VCCまたはALCOM）
+- Projectウィンドウに取り込み済みの、ハンドグレネードギミックのデータ
 
 同じ手順を動画でもご確認いただけます。
 
@@ -20,6 +25,8 @@ VCC / ALCOMから次の2つのパッケージをアバタープロジェクト�
 - [Modular Avatar](https://modular-avatar.nadena.dev/ja)
 - [lilToon](https://lilxyzw.github.io/lilToon/)
 
+追加すると、ProjectウィンドウのPackagesに2つのパッケージが表示されます。
+
 </div>
 </div>
 
@@ -30,7 +37,7 @@ VCC / ALCOMから次の2つのパッケージをアバタープロジェクト�
 </div>
 <div class="step-body" markdown="1">
 
-Projectウィンドウから `MA_GranadeGimmick` Prefabを、アバターのルートオブジェクト直下にドラッグ＆ドロップして配置します。
+Projectウィンドウから `MA_GranadeGimmick` Prefabを、アバターのルートオブジェクト直下にドラッグ＆ドロップして配置します。Hierarchyで、アバターの子オブジェクトとして表示されます。
 
 ![アバター直下に配置した状態](images/place-prefab.png)
 
@@ -44,7 +51,7 @@ Projectウィンドウから `MA_GranadeGimmick` Prefabを、アバターのル�
 </div>
 <div class="step-body" markdown="1">
 
-配置した **`MA_GranadeGimmick` 自体のTransform**を動かして、手榴弾のエフェクトが出る位置をアバターの体格に合わせます。子オブジェクトではなく、このPrefabのルートを動かしてください。
+配置した **`MA_GranadeGimmick` 自体のTransform**を動かして、手榴弾のエフェクトが出る位置をアバターの体格に合わせます。子オブジェクトではなく、このPrefabのルートを動かしてください。子オブジェクトは、`MA_GranadeGimmick` に合わせて一緒に移動します。
 
 </div>
 </div>
@@ -56,7 +63,7 @@ Projectウィンドウから `MA_GranadeGimmick` Prefabを、アバターのル�
 </div>
 <div class="step-body" markdown="1">
 
-配置した `MA_GranadeGimmick` を選択し、InspectorのMA Parametersにある**PBプレフィックス** のパラメータ名をクリップボードにコピーします。
+配置した `MA_GranadeGimmick` を選択し、InspectorのMA Parametersにある**PBプレフィックス** のパラメータ名をクリップボードにコピーします。コピーすると、パラメータ名をそのまま貼り付けられます。
 
 ![MA Parameters](images/ma-parameters.png)
 
@@ -70,7 +77,7 @@ Projectウィンドウから `MA_GranadeGimmick` Prefabを、アバターのル�
 </div>
 <div class="step-body" markdown="1">
 
-掴んで固定したときにギミックを動かしたいPhysBone（スカート、リボン、アホ毛など）を、Hierarchyで選択します。
+掴んで固定したときにギミックを動かしたいPhysBone（スカート、リボン、アホ毛など）を、Hierarchyで選択します。選択すると、InspectorにPhysBoneコンポーネントが表示されます。
 
 ![PhysBoneを選択](images/select-physbone.png)
 
@@ -106,15 +113,15 @@ Projectウィンドウから `MA_GranadeGimmick` Prefabを、アバターのル�
 </div>
 <div class="step-body" markdown="1">
 
+!!! warning "周囲の環境に配慮してください"
+    音と光のエフェクトが発生します。周囲の迷惑にならない範囲でご使用ください。使い終わったらメニューの `HandGrenade_ON` をOFFに戻しておくことを推奨します。
+
 1. **セーフティを解除する**:
    アバターのエクスプレッションメニューから `HandGrenade_ON` をONにします（誤操作防止のため初期状態はOFFです）。
    ![メニューのセーフティ](images/menu-safety.png)
 
 2. **PhysBoneを掴んで固定する**:
    Gameビューで設定したPhysBoneをマウスの右クリックで掴み、そのまま左クリックして固定（Posing）します。固定と同時に手榴弾の音とエフェクトが発生すれば成功です。
-
-!!! warning "周囲の環境に配慮してください"
-    音と光のエフェクトが発生します。周囲の迷惑にならない範囲でご使用ください。使い終わったらメニューの `HandGrenade_ON` をOFFに戻しておくことを推奨します。
 
 </div>
 </div>
