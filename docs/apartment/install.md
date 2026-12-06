@@ -1,6 +1,11 @@
 # 導入
 
-[必要環境](index.md)を確認してから始めてください。
+Apartment for VRCのワールドプロジェクトを作成し、VRChatへアップロードするまでの手順です。
+
+## 準備するもの
+
+- [必要環境](index.md)を満たしたUnity環境（VCCまたはALCOM）
+- BOOTHからダウンロードした `Apartment_SDK3.unitypackage`
 
 導入手順の流れは動画でもご確認いただけます。
 
@@ -36,7 +41,7 @@ VCC / ALCOMからVRChatワールド用プロジェクト（Unity 2022.3.22f1推�
 | Crystal Water FX | 水面シェーダー | [BOOTH](https://tsunamoo.booth.pm/items/3469326) |
 
 !!! warning "UdonSharpの重複に注意"
-    VCC環境ではUdonSharpが最初から組み込まれています。旧バージョンの単体UdonSharpパッケージを上書きインポートしないようご注意ください。
+    旧バージョンの単体UdonSharpパッケージを上書きインポートしないでください。VCC環境ではUdonSharpが最初から組み込まれています。
 
 </div>
 </div>
