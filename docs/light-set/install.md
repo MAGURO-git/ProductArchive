@@ -4,7 +4,7 @@ Light SetをUnityプロジェクトへインポートし、シーンへ配置し
 
 ## 準備するもの
 
-- [仕様](index.md)を満たしたUnityプロジェクト（Unity 2022.3.22f1）
+- [仕様](index.md)を満たしたUnityプロジェクト（Unity 2019 / 2022.3.22f1）
 - BOOTHからダウンロードしたunitypackage
 - Bakeryでベイクする場合は、導入済みのBakery
 

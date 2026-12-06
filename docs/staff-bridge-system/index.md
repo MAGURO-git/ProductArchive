@@ -29,8 +29,9 @@ VRChatワールド用のイベント運営支援ギミック一式です。テ�
 
 | 項目 | 内容 |
 |---|---|
-| Unity | 2022.3.22f1 |
-| VRChat SDK | Worlds SDK 3（3.10.x以降） |
+| Unity | 2022.3.22f1：対応（動作確認済み） |
+| VRChat SDK | Worlds SDK 3（3.10.x以降）：対応（動作確認済み） |
+| 上記以外のUnity・SDKバージョン | 未検証（サポート対象外） |
 | 必須アセット（別途導入が必要） | [FukuroUdon](https://github.com/mimyquality/FukuroUdon)（GitHub）・動作確認済み3.19.5。VCC / ALCOMから導入できます（手順は[導入](install.md)） |
 | 対応プラットフォーム | PC |
 
