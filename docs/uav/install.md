@@ -4,7 +4,7 @@ UAVをUnityプロジェクトへインポートし、シーンへ配置する手
 
 ## 準備するもの
 
-- [仕様](index.md)を満たしたUnityプロジェクト（Unity 2022.3.22f1、2022.3.6f1以降）
+- [仕様](index.md)を満たしたUnityプロジェクト（Unity 2022.3.22f1）
 - BOOTHからダウンロードしたunitypackage
 
 <div class="step-container" markdown="1">

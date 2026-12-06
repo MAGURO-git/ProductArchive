@@ -20,8 +20,9 @@ PhysBone（スカートやアホ毛など）を掴んで固定（Pose）する�
 
 | 項目 | 内容 |
 |---|---|
-| Unity | 2022.3.22f1 |
-| VRChat SDK | Avatars SDK 3.x |
+| Unity | 2022.3.22f1：対応（動作確認済み） |
+| VRChat SDK | Avatars SDK 3.x：対応（動作確認済み） |
+| 上記以外のUnity・SDKバージョン | 未検証（サポート対象外） |
 | 容量 | 約46MB |
 | 必須アセット | [Modular Avatar](https://modular-avatar.nadena.dev/ja) ／ [lilToon](https://lilxyzw.github.io/lilToon/) |
 | 備考 | 3Dモデル・パーティクル・サウンドを同梱。衣装・アバター本体は付属しません |

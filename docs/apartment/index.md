@@ -32,8 +32,9 @@
 
 | 項目 | 内容 |
 |---|---|
-| 制作時Unity | Unity 2019.4.31f1（制作・Worlds SDK 3対応当時） |
-| 制作時SDK | Worlds SDK 3（当時のスタンドアロン版 / UdonSharp v0.20.3） |
+| 制作時Unity | Unity 2019.4.31f1（制作・Worlds SDK 3対応当時）：対応（動作確認済み） |
+| 制作時SDK | Worlds SDK 3（当時のスタンドアロン版 / UdonSharp v0.20.3）：対応（動作確認済み） |
+| 上記以外のUnity・SDKバージョン | 未検証（サポート対象外） |
 | ワールド容量 | 約85MB |
 | 必須アセット（別途導入が必要） | UdonToolkit / iwaSync3 / Crystal Water FX（導入順序は[導入ガイド](install.md)） |
 | 対応プラットフォーム | PC |
