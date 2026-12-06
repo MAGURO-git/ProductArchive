@@ -55,12 +55,6 @@ BOOTHショップ **[M.G.R Tech Creations](https://maguro-vrc.booth.pm/)** で�
 </div>
 
 <div class="product-card" markdown>
-### [Light Set](light-set/index.md)
-
-<span class="badge badge--vrc">VRChat Asset</span>
-</div>
-
-<div class="product-card" markdown>
 [![Staff Bridge System](staff-bridge-system/images/thumbnail.jpg){ .product-icon }](staff-bridge-system/index.md)
 
 ### [Staff Bridge System](staff-bridge-system/index.md)
