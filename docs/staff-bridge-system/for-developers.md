@@ -138,7 +138,7 @@ public class StaffLamp : UdonSharpBehaviour
 
 登録数の上限は128個です。超えた分は登録されず、Consoleにエラーが出ます。
 
-## 制約 { #limits }
+## 連携時の制約 { #limits }
 
 | 項目 | 内容 |
 |---|---|

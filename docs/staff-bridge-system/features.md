@@ -40,7 +40,7 @@
 
 既存のオブジェクトは置き直さずに右クリックからスタッフ限定へ変えられます（[導入](install.md#staff-only-existing)）。
 
-## Unity 側の編集ツール
+## Unity側の編集ツール
 
 主な設定は、**Tools > MGR > Staff Bridge System > セットアップ・カスタマイズ** から編集できます。
 

@@ -4,7 +4,7 @@
 
 ---
 
-## Bakery でベイクする場合
+## Bakeryでベイクする場合
 
 Bakery - GPU Lightmapperを導入している場合の推奨設定です。
 
