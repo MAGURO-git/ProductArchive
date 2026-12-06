@@ -73,7 +73,7 @@ BOOTHショップ **[M.G.R Tech Creations](https://maguro-vrc.booth.pm/)** で�
 
 <span class="badge badge--vrc">VRChat World</span>
 
-<div class="product-env"><span class="env-label">PC</span><span class="env-label">Worlds SDK 3（3.10.x以降）</span></div>
+<div class="product-env"><span class="env-label">PC</span><span class="env-label">Worlds SDK 3.10以降</span></div>
 </div>
 
 </div>
