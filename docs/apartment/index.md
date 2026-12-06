@@ -36,7 +36,7 @@
 | 制作時SDK | Worlds SDK 3（当時のスタンドアロン版 / UdonSharp v0.20.3） |
 | ワールド容量 | 約85MB |
 | 必須アセット | UdonToolkit / iwaSync3 / Crystal Water FX（詳細は[導入](install.md)） |
-| プラットフォーム | PC専用（Quest実機での動作確認は行っていません） |
+| 対応プラットフォーム | PC |
 
 ## ご購入・導入前の確認事項
 

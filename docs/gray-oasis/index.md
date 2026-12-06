@@ -42,7 +42,7 @@
 | ライティング | [Bakery - GPU Lightmapper](https://assetstore.unity.com/packages/tools/level-design/bakery-gpu-lightmapper-122218?locale=ja-JP) でベイク済み（Bakeryを導入していない場合は、ビルトインライトマッパー版のシーンを使用可） |
 | 主要シェーダー | [Filamented Standard for Unity](https://booth.pm/ja/items/3250389) |
 | 必須アセット | QvPen / VizVid / VRC Light Volumes / Visitors Information Board / Mochies Shaders（詳細は[導入](install.md)） |
-| プラットフォーム | PC専用（Quest実機での動作確認は行っていません） |
+| 対応プラットフォーム | PC |
 
 ## ご購入・導入前の確認事項
 

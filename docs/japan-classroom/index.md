@@ -41,7 +41,7 @@
 | 制作時SDK | Worlds SDK 3（2024年2月当時） |
 | ワールド容量 | 約75〜80MB |
 | 必須アセット | VizVid / KineL Player Counter / VRChat向けUI集＋スイッチ（詳細は[導入](install.md)） |
-| プラットフォーム | PC専用（Quest実機での動作確認は行っていません） |
+| 対応プラットフォーム | PC |
 
 ## ご購入・導入前の確認事項
 
