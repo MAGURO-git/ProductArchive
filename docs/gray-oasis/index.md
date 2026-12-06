@@ -19,12 +19,12 @@
 
 ## ギミック
 
-ワールド内に設定されている主なギミックです。特記のないものは商品データにあらかじめ組み込まれています。
+ワールド内に設定されている主なギミックです。別途導入が必要なものは、取得元を併記しています。それ以外は商品データにあらかじめ組み込まれています。
 
-- [VizVid](https://github.com/JLChnToZ/VVMW) — 別途導入が必要
-- [QvPen](https://vpm.ureishi.net/install) — 別途導入が必要
-- [[VRCSDK3] Visitors Information Board](https://booth.pm/ja/items/5403376) — 別途導入が必要
-- [VRC Light Volumes](https://github.com/REDSIM/VRCLightVolumes) — 別途導入が必要
+- [VizVid](https://github.com/JLChnToZ/VVMW) — 別途導入（GitHub）
+- [QvPen](https://vpm.ureishi.net/install) — 別途導入（VPM）
+- [[VRCSDK3] Visitors Information Board](https://booth.pm/ja/items/5403376) — 別途導入（BOOTH）
+- [VRC Light Volumes](https://github.com/REDSIM/VRCLightVolumes) — 別途導入（GitHub）
 - [Smart Mirror](https://booth.pm/ja/items/3292060)
 - [VRCPlayersOnlyMirror](https://booth.pm/ja/items/2685621)
 - メイン操作パネル（パーティクル、環境音、ポストプロセッシング等）
@@ -38,10 +38,11 @@
 | 項目 | 内容 |
 |---|---|
 | 制作時Unity | Unity 2022.3.22f1 |
-| 制作時SDK | Worlds SDK 3（3.10.6） |
+| 制作時SDK | Worlds SDK 3（3.10.6）：対応（動作確認済み） |
+| 上記以外のSDKバージョン | 未検証（サポート対象外） |
 | ライティング | [Bakery - GPU Lightmapper](https://assetstore.unity.com/packages/tools/level-design/bakery-gpu-lightmapper-122218?locale=ja-JP) でベイク済み（Bakeryを導入していない場合は、ビルトインライトマッパー版のシーンを使用可） |
 | 主要シェーダー | [Filamented Standard for Unity](https://booth.pm/ja/items/3250389) |
-| 必須アセット | QvPen / VizVid / VRC Light Volumes / Visitors Information Board / Mochies Shaders（詳細は[導入](install.md)） |
+| 必須アセット（別途導入が必要） | QvPen / VizVid / VRC Light Volumes / Visitors Information Board / Mochies Shaders（導入順序は[導入](install.md)） |
 | 対応プラットフォーム | PC |
 
 ## ご購入・導入前の確認事項

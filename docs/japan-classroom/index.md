@@ -18,11 +18,11 @@
 
 ## ギミック
 
-教室内に設定されている主なギミックです。特記のないものは商品データにあらかじめ組み込まれています。
+教室内に設定されている主なギミックです。別途導入が必要なものは、取得元を併記しています。それ以外は商品データにあらかじめ組み込まれています。
 
-- [VizVid](https://github.com/JLChnToZ/VVMW) — 別途導入が必要
-- [KineL Player Counter](https://vpm.niri.la/howtouse/) — 別途導入が必要
-- [【無料】VRChat向けUI集＋スイッチ](https://kakushop.booth.pm/items/5345171) — 別途導入が必要
+- [VizVid](https://github.com/JLChnToZ/VVMW) — 別途導入（GitHub）
+- [KineL Player Counter](https://vpm.niri.la/howtouse/) — 別途導入（VPM）
+- [【無料】VRChat向けUI集＋スイッチ](https://kakushop.booth.pm/items/5345171) — 別途導入（BOOTH）
 - [【無料】オブジェクトリセットギミック](https://booth.pm/ja/items/4490020)
 - [【無料】VRChat Udon入退室ログアセット](https://booth.pm/ja/items/2683599)
 - [Smart Mirror](https://booth.pm/ja/items/3292060)
@@ -38,9 +38,10 @@
 | 項目 | 内容 |
 |---|---|
 | 制作時Unity | Unity 2022.3.6f1（制作当時） |
-| 制作時SDK | Worlds SDK 3（2024年2月当時） |
+| 制作時SDK | Worlds SDK 3（2024年2月当時）：対応（動作確認済み） |
+| 上記以外のSDKバージョン | 未検証（サポート対象外） |
 | ワールド容量 | 約75〜80MB |
-| 必須アセット | VizVid / KineL Player Counter / VRChat向けUI集＋スイッチ（詳細は[導入](install.md)） |
+| 必須アセット（別途導入が必要） | VizVid / KineL Player Counter / VRChat向けUI集＋スイッチ（導入順序は[導入](install.md)） |
 | 対応プラットフォーム | PC |
 
 ## ご購入・導入前の確認事項
