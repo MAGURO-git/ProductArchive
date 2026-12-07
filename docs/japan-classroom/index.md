@@ -40,7 +40,7 @@
 |---|---|
 | 制作時Unity | Unity 2022.3.22f1 |
 | 制作時SDK | Worlds SDK 3（3.10.6） |
-| ワールド容量 | `<容量>`MB |
+| ワールド容量 | 朝`<容量>`MB / 夕`<容量>`MB / 夜`<容量>`MB（圧縮後） |
 | 必須アセット | [VizVid](https://github.com/JLChnToZ/VVMW) / [KineL Player Counter](https://vpm.niri.la/howtouse/) / [TextMesh Pro VRC Fallback Font JP](https://github.com/Narazaka/tmp-fallback-fonts-jp)（[導入ガイド](install.md)） |
 | プラットフォーム | PC専用 |
 

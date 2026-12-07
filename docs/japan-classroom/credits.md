@@ -8,11 +8,12 @@
 | 【無料】オブジェクトリセットギミック（#たくあん屋） | [BOOTH](https://booth.pm/ja/items/4490020) | 不要 |
 | アズキド時計（UDON, VRChat）（Wmup） | [BOOTH](https://booth.pm/ja/items/2225650) | 不要 |
 | VRCPlayersOnlyMirror（背景なし）（temporal） | [BOOTH](https://booth.pm/ja/items/2685621) | 不要 |
-| M+ Rounded 1c（フォント。The Rounded M+ Project Authors） | 同梱 | 不要 |
+| M+ Rounded 1c（フォント。The Rounded M+ Project Authors） | [Google Fonts](https://fonts.google.com/specimen/M+PLUS+Rounded+1c) | 不要 |
 | Smoke Aura（煙のスプライトシート。CC0） | [OpenGameArt](https://opengameart.org/content/smoke-aura) | 不要 |
 | PLATEAU（国土交通省） | <https://www.mlit.go.jp/plateau/> | 不要 |
 
-<!-- 要確認: UI集の削除、出所不明の画像 -->
+<!-- 確認済み: 「VRChat向けUI集＋スイッチ」は、3シーンと全Prefabに参照が0件（GUID 4889e918・9d77fb47・e8a112bb）のため、表に入れない。vrc-productsのASSETS_LICENSES.txtには残っているので、そちらの更新が要る -->
+<!-- 要確認: 出所の記録が無い画像（clouddome.png、moon.png）は、表に無い（2026-11-19のオーナー判断: 確認不要、そのまま維持） -->
 
 「別途ダウンロードが必要」のアセットは本製品に含まれていません。入手先と導入の順序は[導入ガイド](install.md)を参照してください。
 
