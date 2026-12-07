@@ -7,18 +7,12 @@
 <div class="step-item" markdown="1">
 <div class="step-item-head">
 <span class="step-num">STEP 1</span>
-<h3>分割アーカイブを解凍・結合する</h3>
+<h3>ダウンロードしたファイルを展開する</h3>
 </div>
 <div class="step-body" markdown="1">
 
-BOOTH からダウンロードした分割ファイルを結合して `JapanClassroom.unitypackage` を生成します。
-
-1. `JapanClassroom.part1.zip` を解凍します。
-2. 解凍して現れた `JapanClassroom.part1.exe` を、ダウンロードした `part2.rar` / `part3.rar` と**同じフォルダに置きます**。
-3. `JapanClassroom.part1.exe` をダブルクリックして実行すると、自動的に結合され `JapanClassroom.unitypackage` が生成されます。
-
-!!! tip "Mac や Linux で解凍する場合"
-    `.exe` が実行できない環境では、The Unarchiver などの分割 RAR 対応解凍ソフトを使用して `part1.rar` から解凍してください。
+BOOTHからダウンロードしたzipを展開し、`JapanClassroom_<版>.unitypackage`を取り出します。
+展開手順はBOOTHの`JapanClassroom_<版>_展開方法.pdf`にもあります。
 
 </div>
 </div>
@@ -30,13 +24,28 @@ BOOTH からダウンロードした分割ファイルを結合して `JapanClas
 </div>
 <div class="step-body" markdown="1">
 
-VCC / ALCOM から VRChat ワールド用の新規プロジェクトを作成（Unity 2022.3.22f1 推奨）し、次の必須アセットを導入します。
+VCC / ALCOMからUnity 2022.3.22f1でVRChatワールド用の新規プロジェクトを作成します。
+Manage Packagesで`VRChat SDK - Worlds`のバージョンが3.10.6と異なる場合は、3.10.6に合わせてください。
+
+次に、次の必須アセットをVPMで導入します。
 
 | アセット | 用途 | 入手先 |
 |---|---|---|
 | VizVid | ビデオプレイヤー | [GitHub (VPM)](https://github.com/JLChnToZ/VVMW) |
 | KineL Player Counter | 入室人数カウント | [nirila's VPM Repository](https://vpm.niri.la/howtouse/) |
-| VRChat向けUI集＋スイッチ | ワールド操作UI | [BOOTH](https://kakushop.booth.pm/items/5345171) |
+| TextMesh Pro VRC Fallback Font JP | 操作メニューと出席簿の文字 | [GitHub (VPM)](https://github.com/Narazaka/tmp-fallback-fonts-jp) |
+
+TextMesh Pro VRC Fallback Font JPは、次の手順で導入します。unitypackageのインポートより先に行ってください。
+
+1. ブラウザで<https://vpm.narazaka.net/>を開き、**Add to VCC**を押してリポジトリを追加します。ALCOMを使う場合は、同じリポジトリをALCOMに追加します。
+2. プロジェクトのManage Packagesで、`TextMesh Pro VRC Fallback Font JP`を追加します。
+3. Unityでプロジェクトを開き、**Window > TextMeshPro > Import TMP Essential Resources**を実行します。
+4. **Tools > TextMesh Pro VRC Fallback Font JP を設定**を実行します。
+
+導入できているかは、**MGR > Japan Classroom > Check prerequisites**で確認できます（unitypackageのインポート後に使えます）。
+
+!!! warning "旧版を導入済みの場合"
+    旧版（1.0.1以前）を導入したプロジェクトには上書きせず、新しいプロジェクトにインポートしてください。
 
 </div>
 </div>
@@ -44,14 +53,12 @@ VCC / ALCOM から VRChat ワールド用の新規プロジェクトを作成（
 <div class="step-item" markdown="1">
 <div class="step-item-head">
 <span class="step-num">STEP 3</span>
-<h3>unitypackage をインポートする</h3>
+<h3>unitypackageをインポートする</h3>
 </div>
 <div class="step-body" markdown="1">
 
-STEP 1 で生成した `JapanClassroom.unitypackage` をプロジェクトにインポートします。
-
-!!! note "追加テクスチャについて（要確認）"
-    もし購入データ内に「テクスチャのダウンロードリンク.txt」等の案内が含まれている場合は、記載の指示に従って追加テクスチャをインポートしてください。
+STEP 1で取り出した`JapanClassroom_<版>.unitypackage`を、プロジェクトにインポートします。
+インポートのダイアログでは、すべて選択したまま**Import**を押します。
 
 </div>
 </div>
@@ -63,13 +70,13 @@ STEP 1 で生成した `JapanClassroom.unitypackage` をプロジェクトにイ
 </div>
 <div class="step-body" markdown="1">
 
-`Assets/MGR/JapanClassroom/Scenes/` 配下に3つのシーンが用意されています。
+`Assets/MGR/JapanClassroom/Scene/`に3つのシーンがあります。
 
-- `JapanClassroom_Asa.unity`（朝シーン）
-- `JapanClassroom_Yu.unity`（夕方シーン）
-- `JapanClassroom_Yoru.unity`（夜シーン）
+- `Classroom_Morning.unity`（朝シーン）
+- `Classroom_Evening.unity`（夕方シーン）
+- `Classroom_Night.unity`（夜シーン）
 
-アップロードしたい時間帯のシーンをダブルクリックして開き、VRChat SDK コントロールパネルの「Builder」タブから「Build and Upload」を実行します。
+アップロードしたい時間帯のシーンを開き、VRChat SDKコントロールパネルの**Builder**タブから**Build and Upload**を実行します。
 
 </div>
 </div>
