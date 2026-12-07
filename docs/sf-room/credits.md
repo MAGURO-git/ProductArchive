@@ -7,14 +7,12 @@
 | VRC_Starter Kit SDK3 (UdonSharp版)由来のCC0の素材 | [BOOTH](https://booth.pm/ja/items/3435413) | 不要 |
 | HoloShield | [AdultLink/HoloShield](https://github.com/AdultLink/HoloShield) | 不要 |
 | Exo（フォント） | [NDISCOVER/Exo-1.0](https://github.com/NDISCOVER/Exo-1.0) | 不要 |
-| M+ Rounded 1c（フォント） | 同梱（ライセンス全文は`fonts`フォルダの`LICENSE_OFL.txt`） | 不要 |
+| M+ Rounded 1c（フォント。The Rounded M+ Project Authors） | [Google Fonts](https://fonts.google.com/specimen/M+PLUS+Rounded+1c) | 不要 |
 | Michroma（フォント。リフト横の画面に使用） | [Google Fonts](https://fonts.google.com/specimen/Michroma) | 不要 |
-| 効果音 | 自作 | 不要 |
-| スカイボックス | 自作 | 不要 |
 
 ## BGMのクレジット
 
-利用条件は、同梱の`BGM_瑠璃ルナ/BOOTH_terms_1826356.txt`と配布元のBOOTHページに従います。
+利用条件は、同梱の`BGM_瑠璃ルナ/BOOTH_terms_1826356.txt`と配布元のBOOTHページに従います。協力者のクレジットは、配布元の[商品ページ](https://ruriluna.booth.pm/items/1826356)に記載があります。
 
 - 曲名: ProjectRemember_RememberAvaterHallBGM
 - 作曲者: 瑠璃ルナ
