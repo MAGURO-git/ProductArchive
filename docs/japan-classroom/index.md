@@ -24,10 +24,10 @@
 
 - [VizVid](https://github.com/JLChnToZ/VVMW) — 別途導入（VPM）
 - [KineL Player Counter](https://vpm.niri.la/howtouse/) — 別途導入（VPM）
-- [TextMesh Pro VRC Fallback Font JP](https://github.com/Narazaka/tmp-fallback-fonts-jp) — 別途導入（VPM）。操作メニューと出席簿の文字に使用
+- [TextMesh Pro VRC Fallback Font JP](https://github.com/Narazaka/tmp-fallback-fonts-jp) — 別途導入（VPM）。操作メニューと出席名簿の文字に使用
 - 操作メニュー（ミラー、ポストプロセッシング、パーティクル、動画プレイヤーの切り替えとリセット）
 - チョークで書ける黒板（前後2枚）
-- 出席簿
+- 出席名簿
 - ロッカー
 - つかめる小道具
 - 壁のスイッチ（エアコン、扇風機、蛍光灯）
@@ -62,7 +62,7 @@
 ## ドキュメント一覧
 
 - [導入ガイド](install.md) — zipの展開、必須アセットの導入からアップロードまで
-- [ギミック一覧](gimmicks.md) — 操作メニュー、黒板、出席簿、ロッカー、つかめる小道具、壁のスイッチの操作方法と仕様
+- [ギミック一覧](gimmicks.md) — 操作メニュー、黒板、出席名簿、ロッカー、つかめる小道具、壁のスイッチの操作方法と仕様
 - [夕方シーンの光調整](customize.md) — 西日の角度やライトシャフトの調整方法
 - [トラブルシューティング](troubleshoot.md) — よくある不具合と解決策
 - [使用アセット](credits.md) — 同梱・使用アセットのクレジット

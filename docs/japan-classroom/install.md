@@ -33,7 +33,7 @@ Manage Packagesで`VRChat SDK - Worlds`のバージョンが3.10.6と異なる�
 |---|---|---|
 | VizVid | ビデオプレイヤー | [GitHub (VPM)](https://github.com/JLChnToZ/VVMW) |
 | KineL Player Counter | 入室人数カウント | [nirila's VPM Repository](https://vpm.niri.la/howtouse/) |
-| TextMesh Pro VRC Fallback Font JP | 操作メニューと出席簿の文字 | [GitHub (VPM)](https://github.com/Narazaka/tmp-fallback-fonts-jp) |
+| TextMesh Pro VRC Fallback Font JP | 操作メニューと出席名簿の文字 | [GitHub (VPM)](https://github.com/Narazaka/tmp-fallback-fonts-jp) |
 
 TextMesh Pro VRC Fallback Font JPは、次の手順で導入します。unitypackageのインポートより先に行ってください。
 
