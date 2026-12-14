@@ -182,7 +182,7 @@
    flex だと画像を含む段落が縮んでサムネイルの幅が製品ごとに揃わないため、グリッドで固定する。 */
 .md-typeset .product-hero {
   display: grid;
-  grid-template-columns: 130px 1fr;
+  grid-template-columns: 1fr;
   gap: 0.4em 1.2em;
   align-items: start;
 }
@@ -191,23 +191,29 @@
   margin: 0;
 }
 
+/* 先頭の段落に画像があるときだけ、左にサムネイル列を作る。
+   画像がないページで列を作ると、説明文が 130px の列に入って数文字ごとに折り返される。 */
+.md-typeset .product-hero:has(> p:first-child img) {
+  grid-template-columns: 130px 1fr;
+}
+
 /* 右側は「バッジ／説明／リンク」の3行。サムネイルはその全体に対して縦に通す。 */
-.md-typeset .product-hero > p:first-child {
+.md-typeset .product-hero:has(> p:first-child img) > p:first-child {
   grid-column: 1;
   grid-row: 1 / span 3;
 }
 
-.md-typeset .product-hero > p:not(:first-child) {
+.md-typeset .product-hero:has(> p:first-child img) > p:not(:first-child) {
   grid-column: 2;
 }
 
 /* 画面が狭いときは縦積みにする（横並びだと説明文が潰れる）。 */
 @media screen and (max-width: 600px) {
-  .md-typeset .product-hero {
+  .md-typeset .product-hero:has(> p:first-child img) {
     grid-template-columns: 1fr;
   }
 
-  .md-typeset .product-hero > p:first-child {
+  .md-typeset .product-hero:has(> p:first-child img) > p:first-child {
     grid-row: auto;
     max-width: 130px;
   }
