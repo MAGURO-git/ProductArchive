@@ -11,7 +11,7 @@
 </div>
 <div class="step-body" markdown="1">
 
-VCC / ALCOM または unitypackage から必須アセットをインポートします。
+VCC / ALCOMまたはunitypackageから必須アセットをインポートします。
 
 - [必須アセット1](URL)
 - [必須アセット2](URL)
@@ -22,11 +22,11 @@ VCC / ALCOM または unitypackage から必須アセットをインポートし
 <div class="step-item" markdown="1">
 <div class="step-item-head">
 <span class="step-num">STEP 2</span>
-<h3>unitypackage をインポートする</h3>
+<h3>unitypackageをインポートする</h3>
 </div>
 <div class="step-body" markdown="1">
 
-BOOTHからダウンロードした unitypackage をプロジェクトにインポートします。
+BOOTHからダウンロードしたunitypackageをプロジェクトにインポートします。
 フォルダ構成は変更せずにそのまま展開してください。
 
 </div>
@@ -39,7 +39,7 @@ BOOTHからダウンロードした unitypackage をプロジェクトにイン�
 </div>
 <div class="step-body" markdown="1">
 
-指定の Prefab を配置するか、同梱のサンプルシーンを開きます。
+指定のPrefabを配置するか、同梱のサンプルシーンを開きます。
 
 </div>
 </div>
@@ -51,7 +51,7 @@ BOOTHからダウンロードした unitypackage をプロジェクトにイン�
 </div>
 <div class="step-body" markdown="1">
 
-Unityの Play モードまたは ClientSim で基本動作を確認します。
+UnityのPlayモードまたはClientSimで基本動作を確認します。
 思いどおりに動かない場合は、[トラブルシューティング](troubleshoot.md) を確認してください。
 
 </div>

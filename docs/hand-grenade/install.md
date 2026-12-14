@@ -1,6 +1,11 @@
 # 導入
 
-Modular Avatar を使用したアバターへの導入手順です。[必要環境](index.md)を確認してから始めてください。
+Modular Avatarを使用したアバターへの導入手順です。
+
+## 準備するもの
+
+- [必要環境](index.md)を満たしたアバタープロジェクト（VCCまたはALCOM）
+- Projectウィンドウに取り込み済みの、ハンドグレネードギミックのデータ
 
 同じ手順を動画でもご確認いただけます。
 
@@ -15,10 +20,12 @@ Modular Avatar を使用したアバターへの導入手順です。[必要環�
 </div>
 <div class="step-body" markdown="1">
 
-VCC / ALCOM から次の2つのパッケージをアバタープロジェクトに追加します。
+VCC / ALCOMから次の2つのパッケージをアバタープロジェクトに追加します。
 
 - [Modular Avatar](https://modular-avatar.nadena.dev/ja)
 - [lilToon](https://lilxyzw.github.io/lilToon/)
+
+追加すると、ProjectウィンドウのPackagesに2つのパッケージが表示されます。
 
 </div>
 </div>
@@ -26,11 +33,11 @@ VCC / ALCOM から次の2つのパッケージをアバタープロジェクト�
 <div class="step-item" markdown="1">
 <div class="step-item-head">
 <span class="step-num">STEP 2</span>
-<h3>Prefab をアバター直下に配置する</h3>
+<h3>Prefabをアバター直下に配置する</h3>
 </div>
 <div class="step-body" markdown="1">
 
-Project ウィンドウから `MA_GranadeGimmick` Prefab を、アバターのルートオブジェクト直下にドラッグ＆ドロップして配置します。
+Projectウィンドウから `MA_GranadeGimmick` Prefabを、アバターのルートオブジェクト直下にドラッグ＆ドロップして配置します。Hierarchyで、アバターの子オブジェクトとして表示されます。
 
 ![アバター直下に配置した状態](images/place-prefab.png)
 
@@ -44,7 +51,7 @@ Project ウィンドウから `MA_GranadeGimmick` Prefab を、アバターの�
 </div>
 <div class="step-body" markdown="1">
 
-配置した **`MA_GranadeGimmick` 自体の Transform** を動かして、手榴弾のエフェクトが出る位置をアバターの体格に合わせます。子オブジェクトではなく、この Prefab のルートを動かしてください。
+配置した **`MA_GranadeGimmick` 自体のTransform**を動かして、手榴弾のエフェクトが出る位置をアバターの体格に合わせます。子オブジェクトではなく、このPrefabのルートを動かしてください。子オブジェクトは、`MA_GranadeGimmick` に合わせて一緒に移動します。
 
 </div>
 </div>
@@ -56,7 +63,7 @@ Project ウィンドウから `MA_GranadeGimmick` Prefab を、アバターの�
 </div>
 <div class="step-body" markdown="1">
 
-配置した `MA_GranadeGimmick` を選択し、Inspector の MA Parameters にある **PBプレフィックス** のパラメータ名をクリップボードにコピーします。
+配置した `MA_GranadeGimmick` を選択し、InspectorのMA Parametersにある**PBプレフィックス** のパラメータ名をクリップボードにコピーします。コピーすると、パラメータ名をそのまま貼り付けられます。
 
 ![MA Parameters](images/ma-parameters.png)
 
@@ -66,13 +73,13 @@ Project ウィンドウから `MA_GranadeGimmick` Prefab を、アバターの�
 <div class="step-item" markdown="1">
 <div class="step-item-head">
 <span class="step-num">STEP 5</span>
-<h3>発火させたい PhysBone を選ぶ</h3>
+<h3>発火させたいPhysBoneを選ぶ</h3>
 </div>
 <div class="step-body" markdown="1">
 
-掴んで固定したときにギミックを動かしたい PhysBone（スカート、リボン、アホ毛など）を、Hierarchy で選択します。
+掴んで固定したときにギミックを動かしたいPhysBone（スカート、リボン、アホ毛など）を、Hierarchyで選択します。選択すると、InspectorにPhysBoneコンポーネントが表示されます。
 
-![PhysBone を選択](images/select-physbone.png)
+![PhysBoneを選択](images/select-physbone.png)
 
 </div>
 </div>
@@ -80,19 +87,19 @@ Project ウィンドウから `MA_GranadeGimmick` Prefab を、アバターの�
 <div class="step-item" markdown="1">
 <div class="step-item-head">
 <span class="step-num">STEP 6</span>
-<h3>PhysBone のパラメータを設定する</h3>
+<h3>PhysBoneのパラメータを設定する</h3>
 </div>
 <div class="step-body" markdown="1">
 
-選択した PhysBone コンポーネントで、次の3項目を設定します。
+選択したPhysBoneコンポーネントで、次の3項目を設定します。
 
 | 場所 | 項目 | 設定値 |
 |---|---|---|
 | **Grab & Pose** | Allow Grabbing | **True**（チェックを入れる） |
 | **Grab & Pose** | Allow Posing | **True**（チェックを入れる） |
-| **Options** | Parameter | **STEP 4 でコピーしたパラメータ名を貼り付け** |
+| **Options** | Parameter | **STEP 4でコピーしたパラメータ名を貼り付け** |
 
-![PhysBone の設定](images/physbone-settings.png)
+![PhysBoneの設定](images/physbone-settings.png)
 
 これで設定は完了です。
 
@@ -102,19 +109,19 @@ Project ウィンドウから `MA_GranadeGimmick` Prefab を、アバターの�
 <div class="step-item" markdown="1">
 <div class="step-item-head">
 <span class="step-num">STEP 7</span>
-<h3>Play モードで動作を確認する</h3>
+<h3>Playモードで動作を確認する</h3>
 </div>
 <div class="step-body" markdown="1">
 
+!!! warning "周囲の環境に配慮してください"
+    音と光のエフェクトが発生します。周囲の迷惑にならない範囲でご使用ください。使い終わったらメニューの `HandGrenade_ON` をOFFに戻しておくことを推奨します。
+
 1. **セーフティを解除する**:
-   アバターのエクスプレッションメニューから `HandGrenade_ON` を ON にします（誤操作防止のため初期状態は OFF です）。
+   アバターのエクスプレッションメニューから `HandGrenade_ON` をONにします（誤操作防止のため初期状態はOFFです）。
    ![メニューのセーフティ](images/menu-safety.png)
 
-2. **PhysBone を掴んで固定する**:
-   Game ビューで設定した PhysBone をマウスの右クリックで掴み、そのまま左クリックして固定（Posing）します。固定と同時に手榴弾の音とエフェクトが発生すれば成功です。
-
-!!! warning "周囲の環境に配慮してください"
-    音と光のエフェクトが発生します。周囲の迷惑にならない範囲でご使用ください。使い終わったらメニューの `HandGrenade_ON` を OFF に戻しておくことを推奨します。
+2. **PhysBoneを掴んで固定する**:
+   Gameビューで設定したPhysBoneをマウスの右クリックで掴み、そのまま左クリックして固定（Posing）します。固定と同時に手榴弾の音とエフェクトが発生すれば成功です。
 
 </div>
 </div>

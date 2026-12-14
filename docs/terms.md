@@ -2,13 +2,13 @@
 
 このページは、ショップ共通の「M.G.R Tech Creations の販売物全般利用規約」（ver.20261129）の全文です。
 
-!!! info "PDF 版について"
-    同じ内容の PDF を [Google Drive](https://drive.google.com/drive/folders/1pLcx18DQoFpwCZh_F2Y6LUG_pOl5QvFB?usp=drive_link) で公開しています。**記載に差異がある場合は PDF 版が優先します。**
+!!! info "PDF版について"
+    同じ内容のPDFを [Google Drive](https://drive.google.com/drive/folders/1pLcx18DQoFpwCZh_F2Y6LUG_pOl5QvFB?usp=drive_link) で公開しています。**記載に差異がある場合はPDF版が優先します。**
 
 !!! note "2026年8月5日 改定"
-    ショップ名の変更にともない、名義を「M.G.R雑貨店」から「M.G.R Tech Creations」へ更新しました。あわせて「許諾期間および許諾の変更等」の条項を更新しています。許諾条件（A〜W）の内容に変更はありません。旧版は Google Drive の `old/` に保管しています。
+    ショップ名の変更にともない、名義を「M.G.R雑貨店」から「M.G.R Tech Creations」へ更新しました。あわせて「許諾期間および許諾の変更等」の条項を更新しています。許諾条件（A〜W）の内容に変更はありません。旧版はGoogle Driveの `old/` に保管しています。
 
-    この利用規約は、VN3ライセンス Ver.1.10 に準拠した VN3ライセンス利用規約ジェネレータ Ver.1.11 を利用して作成されました。
+    この利用規約は、VN3ライセンスVer.1.10に準拠したVN3ライセンス利用規約ジェネレータVer.1.11を利用して作成されました。
 
 ## 製品ごとの条件（簡易版）
 
@@ -16,8 +16,8 @@
 
 共通規約とは別の規約が適用されるのは、現在この3つだけです。
 
-- **[Apartment for VRC](apartment/index.md)** — [専用の利用規約](apartment/terms.md)。R-18 / R-18G を含むコンテンツでの利用ができます（例外あり）
-- **[SF-ROOM for VRC](sf-room/index.md) の SDK2 データ** — [UV ライセンス](https://uv-license.com/ja/license?utf8=%E2%9C%93&pcu=true&ccu=true&seu=true&veu=true&remarks=true)。SDK3 データは共通規約です
+- **[Apartment for VRC](apartment/index.md)** — [専用の利用規約](apartment/terms.md)。R-18 / R-18Gを含むコンテンツでの利用ができます（例外あり）
+- **[SF-ROOM for VRC](sf-room/index.md) のSDK2データ**（配布終了済み・旧購入者向け） — [UVライセンス](https://uv-license.com/ja/license?utf8=%E2%9C%93&pcu=true&ccu=true&seu=true&veu=true&remarks=true)。SDK3データは共通規約です
 - **[Staff Bridge System](staff-bridge-system/index.md)** — [専用の利用規約（PDF）](https://drive.google.com/file/d/1udZaWP37aN14rFh5DS4WfA0J7ZAQSaax/view?usp=sharing)。チームライセンスおよびスタッフ運用の特記事項があります
 
 | 製品 | 商用利用 | 改変 | 再配布 | パブリック化 |
@@ -25,7 +25,7 @@
 | [GRAY OASIS](gray-oasis/index.md) | 可 | 可 | 不可 | 可 |
 | [Japan Classroom](japan-classroom/index.md) | 可 | 可 | 不可 | 可 |
 | [SF-ROOM for VRC](sf-room/index.md)（SDK3データ） | 可 | 可 | 不可 | 可 |
-| [SF-ROOM for VRC](sf-room/index.md)（SDK2データ） | 可 | 可 | 不可（例外あり） | 可 |
+| [SF-ROOM for VRC](sf-room/index.md)（SDK2データ・配布終了済み） | 可 | 可 | 不可（例外あり） | 可 |
 | [Apartment for VRC](apartment/index.md) | 可 | 可 | 不可（例外あり） | 可 |
 | [ハンドグレネードギミック](hand-grenade/index.md) | 可 | 可 | 不可 | — |
 | [無人航空機 / UAV](uav/index.md) | 可 | 可 | 不可 | — |
@@ -34,7 +34,7 @@
 「—」はその製品に該当する項目がないことを示します。
 
 !!! info "「不可（例外あり）」について"
-    Apartment for VRC と SF-ROOM for VRC の SDK2 データは、**購入者本人を含む2名まで**であれば、同じデータを共有して制作できます（追加の購入は不要）。Staff Bridge System は、チームライセンスにおいて同一運営団体内での共有制作が認められています。
+    Apartment for VRCとSF-ROOM for VRCのSDK2データは、**購入者本人を含む2名まで**であれば、同じデータを共有して制作できます（追加の購入は不要）。Staff Bridge Systemは、チームライセンスにおいて同一運営団体内での共有制作が認められています。
 
 ---
 
