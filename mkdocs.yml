@@ -86,7 +86,7 @@ nav:
       - sf-room/index.md
       - 導入: sf-room/install.md
       - ギミック一覧: sf-room/gimmicks.md
-      - 演出の調整: sf-room/customize.md
+      - カスタマイズ: sf-room/customize.md
       - トラブルシューティング: sf-room/troubleshoot.md
       - 使用アセット: sf-room/credits.md
       - 更新履歴: sf-room/changelog.md
