@@ -730,6 +730,10 @@
   font-weight: 700;
   border: none;
   padding: 0;
+  /* flex の子は既定で内容の幅より縮まない。幅 360px で長い見出し（ファイル名など）が
+     カードの外にはみ出してページ全体が横に伸びるため、縮めて折り返す。 */
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .md-typeset .step-body {
