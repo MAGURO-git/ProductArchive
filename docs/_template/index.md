@@ -30,7 +30,7 @@
 | VRChat SDK | Worlds SDK 3.x / Avatars SDK 3.x |
 | 必須アセット | [必須アセット名](URL) |
 | 容量 | 約XX MB |
-| プラットフォーム | PC / Quest |
+| 対応プラットフォーム | PC |
 
 ## ご購入・導入前の確認事項
 

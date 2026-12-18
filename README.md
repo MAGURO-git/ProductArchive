@@ -20,4 +20,4 @@ BOOTHショップ「[M.G.R Tech Creations](https://maguro-vrc.booth.pm/)」で�
 
 ## お問い合わせ
 
-不具合や不明点は、[BOOTH](https://maguro-vrc.booth.pm/) のメッセージ機能からご連絡ください。
+不具合や不明点は、[BOOTH](https://maguro-vrc.booth.pm/) のメッセージ機能からご連絡ください。基本的なVRChat / Unityの操作方法についてはご案内していません。

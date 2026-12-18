@@ -24,7 +24,7 @@ UdonSharpやUdon Graphで自作ギミックを書く方向けのページです�
 <div markdown>
 <input type="checkbox" id="zoom-switch-path" class="zoom-toggle" aria-label="経路図を拡大する">
 <label for="zoom-switch-path" class="zoom-open" markdown>
-![スイッチの発火と同期の経路。押した人のクライアントで受け手ギミックへ SendCustomEvent が1回だけ走り、SBS はそれとは別に表示用の記録をグローバル同期する。ギミックの状態を全員へ揃えることとレイトジョイナーへの反映は受け手側の責務](images/dev-switch-path.svg)
+![スイッチの発火と同期の経路。押した人のクライアントで受け手ギミックへSendCustomEventが1回だけ走り、SBSはそれとは別に表示用の記録をグローバル同期する。ギミックの状態を全員へ揃えることとレイトジョイナーへの反映は受け手側の責務](images/dev-switch-path.svg)
 </label>
 </div>
 
@@ -32,7 +32,7 @@ UdonSharpやUdon Graphで自作ギミックを書く方向けのページです�
 
 ## グローバルにするなら、イベントを配らず状態を書く { #make-it-global }
 
-受け側は、イベントを配るのではなく `[UdonSynced]` に状態を書きます。
+受け側はイベントを配るのではなく `[UdonSynced]` に状態を書きます。
 
 - 同期変数の現在値は、レイトジョイナー・入り直しにも届きます（[Late Joiners](https://creators.vrchat.com/worlds/udon/networking/late-joiners/)）
 - `SendCustomNetworkEvent(All, ...)` はその瞬間にいた人にしか届かず、レイトジョイナーには再生されません（[Network Events](https://creators.vrchat.com/worlds/udon/networking/events/)）。状態を持つギミックには不向きです
@@ -138,26 +138,26 @@ public class StaffLamp : UdonSharpBehaviour
 
 登録数の上限は128個です。超えた分は登録されず、Consoleにエラーが出ます。
 
-## 制約 { #limits }
+## 連携時の制約 { #limits }
 
 | 項目 | 内容 |
 |---|---|
 | スイッチの表示上限 | 32件。超過分はスイッチタブに出ません |
-| StaffTrigger の数 | 1シーンに1個。複数あるとメニューの作り直しが中止されます |
+| StaffTriggerの数 | 1シーンに1個。複数あるとメニューの作り直しが中止されます |
 | イベント名 | 文字列指定のため、間違ってもコンパイルエラーになりません。診断（健全性チェック）が発火先にその名前が実在するかを検査します |
 | 作り直しの引き継ぎ | メニューを作り直しても、スイッチの設定は自動で引き継がれます |
 | カテゴリ | カテゴリ一覧に登録できる名前は9個までです。10個目以降の行は「すべて」「お気に入り」にだけ出ます。各行のカテゴリは、「行の振り分け」で行をドラッグして決めます |
-| 行ID | 各行に自動で振られる固定番号で、スタッフの★を結びつけます。並べ替えても変わりません。値を書き換えたり、別のワールドの設定ファイルを読み込んだりすると、★が別のスイッチに付くことがあります（[詳細](reference.md#trigger-category)） |
+| 行ID | 各行に自動で振られる固定番号で、スタッフの★を結びつけます。並べ替えても変わりません。値を書き換えたり、別のワールドの設定ファイルを読み込んだりすると、★が別のスイッチに付くことがあります（[カテゴリと★のリファレンス](reference.md#trigger-category)） |
 | 設定の退避 | スイッチページの「設定を書き出し (.asset)」で設定一式（カテゴリ一覧・各行のカテゴリ・行IDを含む）を保存できます |
-| 発火先の型 | `VRC.Udon.UdonBehaviour`。UdonSharp 製・Udon Graph 製のどちらも指定できます |
+| 発火先の型 | `VRC.Udon.UdonBehaviour`。UdonSharp製・Udon Graph製のどちらも指定できます |
 
 ## 公式リファレンス { #official-refs }
 
 同期の説明はVRChat公式の次のドキュメントに基づいています。
 
-- [Networking 全般](https://creators.vrchat.com/worlds/udon/networking/)
-- [同期変数と Manual Sync（RequestSerialization / OnDeserialization）](https://creators.vrchat.com/worlds/udon/networking/variables/)
+- [Networking全般](https://creators.vrchat.com/worlds/udon/networking/)
+- [同期変数とManual Sync（RequestSerialization / OnDeserialization）](https://creators.vrchat.com/worlds/udon/networking/variables/)
 - [ネットワークイベント（SendCustomNetworkEvent）](https://creators.vrchat.com/worlds/udon/networking/events/)
 - [Ownership（SetOwner・退室時の自動移転）](https://creators.vrchat.com/worlds/udon/networking/ownership/)
 - [レイトジョイナーの扱い](https://creators.vrchat.com/worlds/udon/networking/late-joiners/)
-- [UdonSharp の属性（UdonBehaviourSyncMode）](https://creators.vrchat.com/worlds/udon/udonsharp/attributes/)
+- [UdonSharpの属性（UdonBehaviourSyncMode）](https://creators.vrchat.com/worlds/udon/udonsharp/attributes/)

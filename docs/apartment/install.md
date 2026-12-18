@@ -1,6 +1,11 @@
 # 導入
 
-[必要環境](index.md)を確認してから始めてください。
+Apartment for VRCのワールドプロジェクトを作成し、VRChatへアップロードするまでの手順です。
+
+## 準備するもの
+
+- [必要環境](index.md)を満たしたUnity環境（VCCまたはALCOM）
+- BOOTHからダウンロードした `Apartment_SDK3.unitypackage`
 
 導入手順の流れは動画でもご確認いただけます。
 
@@ -15,7 +20,7 @@
 </div>
 <div class="step-body" markdown="1">
 
-VCC / ALCOM から VRChat ワールド用プロジェクト（Unity 2022.3.22f1 推奨）を作成します。
+VCC / ALCOMからVRChatワールド用プロジェクト（Unity 2022.3.22f1推奨）を作成します。
 
 </div>
 </div>
@@ -35,8 +40,8 @@ VCC / ALCOM から VRChat ワールド用プロジェクト（Unity 2022.3.22f1 
 | iwaSync3 | メディアプレイヤー | [BOOTH](https://booth.pm/ja/items/2666275) |
 | Crystal Water FX | 水面シェーダー | [BOOTH](https://tsunamoo.booth.pm/items/3469326) |
 
-!!! warning "UdonSharp の重複に注意"
-    VCC環境では UdonSharp が最初から組み込まれています。旧バージョンの単体 UdonSharp パッケージを上書きインポートしないようご注意ください。
+!!! warning "UdonSharpの重複に注意"
+    旧バージョンの単体UdonSharpパッケージを上書きインポートしないでください。VCC環境ではUdonSharpが最初から組み込まれています。
 
 </div>
 </div>
@@ -44,11 +49,11 @@ VCC / ALCOM から VRChat ワールド用プロジェクト（Unity 2022.3.22f1 
 <div class="step-item" markdown="1">
 <div class="step-item-head">
 <span class="step-num">STEP 3</span>
-<h3>Apartment_SDK3.unitypackage をインポートする</h3>
+<h3>Apartment_SDK3.unitypackageをインポートする</h3>
 </div>
 <div class="step-body" markdown="1">
 
-BOOTH からダウンロードした `Apartment_SDK3.unitypackage` をプロジェクトにインポートします。
+BOOTHからダウンロードした `Apartment_SDK3.unitypackage` をプロジェクトにインポートします。
 
 </div>
 </div>
@@ -56,11 +61,11 @@ BOOTH からダウンロードした `Apartment_SDK3.unitypackage` をプロジ�
 <div class="step-item" markdown="1">
 <div class="step-item-head">
 <span class="step-num">STEP 4</span>
-<h3>UdonToolkit の設定を確認する</h3>
+<h3>UdonToolkitの設定を確認する</h3>
 </div>
 <div class="step-body" markdown="1">
 
-メニューバーの **Edit > Project Settings > UdonToolkit** を開き、必要なレイヤー設定や初期化設定が完了していることを確認します。
+メニューバーの**Edit > Project Settings > UdonToolkit**を開き、必要なレイヤー設定や初期化設定が完了していることを確認します。
 
 </div>
 </div>
@@ -72,7 +77,7 @@ BOOTH からダウンロードした `Apartment_SDK3.unitypackage` をプロジ�
 </div>
 <div class="step-body" markdown="1">
 
-同梱のシーンファイルを開き、Play モードで動作確認後、VRChat SDK コントロールパネルからアップロードを実行します。
+同梱のシーンファイルを開き、Playモードで動作確認後、VRChat SDKコントロールパネルからアップロードを実行します。
 
 </div>
 </div>

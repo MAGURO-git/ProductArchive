@@ -4,32 +4,32 @@ v1.0.0
 
 ■2024/05/23
 v1.1.0
-    - Added
-        ビルトインライトマッパーでベイクしたシーンを別のパッケージで配布
-        ビルトインライトマッパーに対応したPrefabを追加
+- Added
+    ビルトインライトマッパーでベイクしたシーンを別のパッケージで配布
+    ビルトインライトマッパーに対応したPrefabを追加
 
-    - Improved
-        ライティングの軽微な調整
+- Improved
+    ライティングの軽微な調整
 
-    - Changed
-        より多くのテクスチャデータをMEGAストレージに移行
+- Changed
+    より多くのテクスチャデータを外部クラウドストレージへ移行
 
 ■2024/05/23
 v1.1.1
-    - Improved
-        ビルトインライトマッパーに対応したシーンのブループリントIDをデタッチ(https://github.com/MAGURO-git/ProductArchive/issues/5)
+- Improved
+    ビルトインライトマッパーに対応したシーンのブループリントIDをデタッチ(https://github.com/MAGURO-git/ProductArchive/issues/5)
 
 ■2024/06/16
 v1.1.2
-    - Improved
-        見た目に不具合のあったFBXを調整
+- Improved
+    見た目に不具合のあったFBXを調整
 
 ■2025/05/23
 v1.2.0
-    - Added
-        VRC Light Volumesに対応
-        ベッド周りにスイッチギミックを追加
-        オブジェクトを追加配置
-    
-    - Improved
-       オブジェクトの配置を微調整        
+- Added
+    VRC Light Volumesに対応
+    ベッド周りにスイッチギミックを追加
+    オブジェクトを追加配置
+
+- Improved
+    オブジェクトの配置を微調整
