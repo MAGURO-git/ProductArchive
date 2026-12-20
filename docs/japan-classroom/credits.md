@@ -10,7 +10,6 @@
 | VRCPlayersOnlyMirror（背景なし）（temporal） | [BOOTH](https://booth.pm/ja/items/2685621) | 不要 |
 | M+ Rounded 1c（フォント。The Rounded M+ Project Authors） | [Google Fonts](https://fonts.google.com/specimen/M+PLUS+Rounded+1c) | 不要 |
 | Smoke Aura（煙のスプライトシート。CC0） | [OpenGameArt](https://opengameart.org/content/smoke-aura) | 不要 |
-| PLATEAU（国土交通省） | <https://www.mlit.go.jp/plateau/> | 不要 |
 
 <!-- 確認済み: 「VRChat向けUI集＋スイッチ」は、3シーンと全Prefabに参照が0件（GUID 4889e918・9d77fb47・e8a112bb）のため、表に入れない。vrc-productsのASSETS_LICENSES.txtには残っているので、そちらの更新が要る -->
 <!-- 要確認: 出所の記録が無い画像（clouddome.png、moon.png）は、表に無い（2026-11-19のオーナー判断: 確認不要、そのまま維持） -->
@@ -32,7 +31,3 @@
 Powered by Stability AI
 
 This Stability AI Model is licensed under the Stability AI Community License, Copyright (c) Stability AI Ltd. All Rights Reserved.
-
-## 出典
-
-3D都市モデル（Project PLATEAU）堺市（2022年度）を加工してスカイボックスに使用しています。出典: <https://www.geospatial.jp/ckan/dataset/plateau-27140-sakai-shi-2022>
