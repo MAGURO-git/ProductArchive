@@ -5,7 +5,7 @@ Japan Classroomのワールドプロジェクトを作成し、VRChatへアッ�
 ## 準備するもの
 
 - [必要環境](index.md)を満たしたUnity環境（VCCまたはALCOM）
-- BOOTHからダウンロードした分割ファイル（`part1.zip`、`part2.rar`、`part3.rar`）
+- BOOTHからダウンロードしたzip
 
 <div class="step-container" markdown="1">
 
