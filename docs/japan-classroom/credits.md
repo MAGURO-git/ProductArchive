@@ -3,7 +3,6 @@
 | アセット | 配布元 | 別途ダウンロード |
 |---|---|---|
 | VizVid | [JLChnToZ/VVMW](https://github.com/JLChnToZ/VVMW) | 必要（同梱していません） |
-| KineL Player Counter（nirila's VPM Repository） | <https://vpm.niri.la/howtouse/> | 必要（同梱していません） |
 | TextMesh Pro VRC Fallback Font JP（Narazaka） | [Narazaka/tmp-fallback-fonts-jp](https://github.com/Narazaka/tmp-fallback-fonts-jp) | 必要（同梱していません） |
 | 【無料】オブジェクトリセットギミック（#たくあん屋） | [BOOTH](https://booth.pm/ja/items/4490020) | 不要 |
 | アズキド時計（UDON, VRChat）（Wmup） | [BOOTH](https://booth.pm/ja/items/2225650) | 不要 |

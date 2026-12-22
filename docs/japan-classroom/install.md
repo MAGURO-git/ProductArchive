@@ -31,7 +31,6 @@ Manage Packagesで`VRChat SDK - Worlds`のバージョンが3.10.6と異なる�
 | アセット | 用途 | 入手先 |
 |---|---|---|
 | VizVid | ビデオプレイヤー | [GitHub（VPM）](https://github.com/JLChnToZ/VVMW) |
-| KineL Player Counter | 入室人数カウント | [nirila's VPM Repository](https://vpm.niri.la/howtouse/) |
 | TextMesh Pro VRC Fallback Font JP | 操作メニューと出席名簿の文字 | [GitHub（VPM）](https://github.com/Narazaka/tmp-fallback-fonts-jp) |
 
 ビデオプレイヤーのVizVidは、VPMで導入します。
@@ -39,11 +38,7 @@ Manage Packagesで`VRChat SDK - Worlds`のバージョンが3.10.6と異なる�
 1. VCC / ALCOMの設定（Settings）にあるPackagesのAdd Repositoryで、`https://xtlcdn.github.io/vpm/index.json`を追加します。
 2. プロジェクトのManage Packagesで、`VizVid`を追加します。
 
-KineL Player Counterの導入は、表のリンク先の案内に従ってください。
-
-動作確認済みのバージョンは、VizVidが1.8.2、TextMesh Pro VRC Fallback Font JPが1.0.2、KineL Player Counterが1.5.3です。
-
-<!-- TODO(確認): VizVid 1.8.2とTextMesh Pro VRC Fallback Font JP 1.0.2は、1.1.0のクリーンインポートの検証で確認した版。KineL Player Counter 1.5.3は、1.0.2の配布物のクリーンインストール検証で確認した版で、今回のクリーンインポートの雛形には未導入のため1.1.0では未検証。KineLをVPMから導入した経路も未確認（1.0.2の検証はGitHubのリリースのzip） -->
+動作確認済みのバージョンは、VizVidが1.8.2、TextMesh Pro VRC Fallback Font JPが1.0.2です。
 
 TextMesh Pro VRC Fallback Font JPは、次の手順で導入します。unitypackageのインポートより先に行ってください。
 

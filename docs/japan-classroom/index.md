@@ -23,7 +23,6 @@
 特記のないものは同梱済みです。
 
 - [VizVid](https://github.com/JLChnToZ/VVMW) — 別途導入（VPM）
-- [KineL Player Counter](https://vpm.niri.la/howtouse/) — 別途導入（VPM）
 - [TextMesh Pro VRC Fallback Font JP](https://github.com/Narazaka/tmp-fallback-fonts-jp) — 別途導入（VPM）。操作メニューと出席名簿の文字に使用
 - 操作メニュー（ミラー、ポストプロセッシング、パーティクル、動画プレイヤーの切り替えとリセット）
 - チョークで書ける黒板（前後2枚、チョーク入れ付き）
@@ -41,7 +40,7 @@
 | 制作時Unity | Unity 2022.3.22f1 |
 | 制作時SDK | Worlds SDK 3（3.10.6） |
 | ワールド容量 | 約87MB（圧縮後、朝・夕・夜の平均） |
-| 必須アセット | [VizVid](https://github.com/JLChnToZ/VVMW) / [KineL Player Counter](https://vpm.niri.la/howtouse/) / [TextMesh Pro VRC Fallback Font JP](https://github.com/Narazaka/tmp-fallback-fonts-jp)（[導入ガイド](install.md)） |
+| 必須アセット | [VizVid](https://github.com/JLChnToZ/VVMW) / [TextMesh Pro VRC Fallback Font JP](https://github.com/Narazaka/tmp-fallback-fonts-jp)（[導入ガイド](install.md)） |
 | プラットフォーム | PC専用 |
 
 ## ご購入・導入前の確認事項
