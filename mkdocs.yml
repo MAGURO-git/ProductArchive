@@ -82,6 +82,7 @@ nav:
       - トラブルシューティング: japan-classroom/troubleshoot.md
       - 使用アセット: japan-classroom/credits.md
       - 更新履歴: japan-classroom/changelog.md
+      - 開発状況: japan-classroom/roadmap.md
   - SF-ROOM for VRC:
       - sf-room/index.md
       - 導入: sf-room/install.md
