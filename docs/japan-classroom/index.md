@@ -16,7 +16,6 @@
 - [夕方シーン（YU）](https://vrchat.com/home/world/wrld_b3bc231e-bee7-400a-98f9-f31b45a05919) — 西日と窓からのライトシャフト（光条）が入る夕方の教室
 - [夜シーン（YORU）](https://vrchat.com/home/world/wrld_6b904d32-3355-49b8-a694-74389c4dcecc) — 月明かりが差し込み、照明を3段階に切り替えられる放課後の教室
 
-<!-- 要確認: サンプルワールド。夜シーンの説明は、公開中の1.0.1のサンプルワールドではなく1.1.0の内容。サンプルを1.1.0へ更新してから公開する -->
 <!-- 要確認: 朝・夕方シーンの説明（青空と日差し、西日とライトシャフト）が、窓の外の空を作り直した後の見え方と合っているか（スクリーンショットで確認） -->
 
 ## ギミック
@@ -41,11 +40,9 @@
 |---|---|
 | 制作時Unity | Unity 2022.3.22f1 |
 | 制作時SDK | Worlds SDK 3（3.10.6） |
-| ワールド容量 | 朝`<容量>`MB / 夕`<容量>`MB / 夜`<容量>`MB（圧縮後） |
+| ワールド容量 | 約87MB（圧縮後、朝・夕・夜の平均） |
 | 必須アセット | [VizVid](https://github.com/JLChnToZ/VVMW) / [KineL Player Counter](https://vpm.niri.la/howtouse/) / [TextMesh Pro VRC Fallback Font JP](https://github.com/Narazaka/tmp-fallback-fonts-jp)（[導入ガイド](install.md)） |
 | プラットフォーム | PC専用 |
-
-<!-- 要確認: ワールド容量 -->
 
 ## ご購入・導入前の確認事項
 

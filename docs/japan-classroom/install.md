@@ -12,9 +12,6 @@
 <div class="step-body" markdown="1">
 
 BOOTHからダウンロードしたzipを展開し、`JapanClassroom_1.1.0.unitypackage`を取り出します。
-展開手順はBOOTHの`JapanClassroom_1.1.0_展開方法.pdf`にもあります。
-
-<!-- TODO(確認): PDFのファイル名と、BOOTHでの置き方（zipに入れるか別ファイルか）は、アップロード時に確定する。vrc-productsの配布物の記録は1.0.2のファイル名なので、1.1.0の配布物を作るときに名前を合わせる -->
 
 </div>
 </div>
@@ -44,9 +41,9 @@ Manage Packagesで`VRChat SDK - Worlds`のバージョンが3.10.6と異なる�
 
 KineL Player Counterの導入は、表のリンク先の案内に従ってください。
 
-動作確認済みのバージョンは、VizVidが1.8.3、KineL Player Counterが1.5.3です。
+動作確認済みのバージョンは、VizVidが1.8.2、TextMesh Pro VRC Fallback Font JPが1.0.2、KineL Player Counterが1.5.3です。
 
-<!-- TODO(確認): VizVid 1.8.3とKineL Player Counter 1.5.3は、1.0.2の配布物のクリーンインストール検証で確認した版。1.1.0の配布物での検証は未実施。KineLをVPMから導入した経路は未確認（検証はGitHubのリリースのzip）。TextMesh Pro VRC Fallback Font JPの版も未確認のため書いていない -->
+<!-- TODO(確認): VizVid 1.8.2とTextMesh Pro VRC Fallback Font JP 1.0.2は、1.1.0のクリーンインポートの検証で確認した版。KineL Player Counter 1.5.3は、1.0.2の配布物のクリーンインストール検証で確認した版で、今回のクリーンインポートの雛形には未導入のため1.1.0では未検証。KineLをVPMから導入した経路も未確認（1.0.2の検証はGitHubのリリースのzip） -->
 
 TextMesh Pro VRC Fallback Font JPは、次の手順で導入します。unitypackageのインポートより先に行ってください。
 
@@ -73,7 +70,7 @@ TextMesh Pro VRC Fallback Font JPは、次の手順で導入します。unitypac
 STEP 1で取り出した`JapanClassroom_1.1.0.unitypackage`を、プロジェクトにインポートします。
 インポートのダイアログでは、すべて選択したまま**Import**を押します。
 
-<!-- TODO(確認): 取り込みの目安は、1.1.0の配布物で測ってから書く。1.0.2の配布物では、unitypackageが約630MB、制作時のPCで約2分20秒だった -->
+取り込みにかかる時間の目安は約8分です（制作時のPCでのクリーンインポートの実測は484秒。お使いの環境によって前後します）。
 
 </div>
 </div>
@@ -94,9 +91,9 @@ STEP 1で取り出した`JapanClassroom_1.1.0.unitypackage`を、プロジェク
 アップロードしたい時間帯のシーンを開き、VRChat SDKコントロールパネルの**Builder**タブから**Build and Upload**を実行します。
 
 !!! note "Build Panelの情報について"
-    Build PanelのInfoに、UIのシェーダー（Super-Sampled UI）への切り替えの項目が表示されることがあります。**Auto Fix**を押して問題ありません（UIのマテリアルが変更されるだけです）。
+    3つのシーンとも、Build PanelはError 0件、Warning 0件、Info 1件です。Infoは、パーティクルのrollingを無効にする提案で、エラーや警告ではありません。
 
-<!-- TODO(確認): Auto Fixの案内は、1.0.2の配布物の検証結果。1.1.0の配布物でBuild Panelに出るInfoの内容は未確認 -->
+<!-- TODO(確認): Info 1件（パーティクルのrolling無効化の提案）にAuto Fixを押した場合の挙動は未確認のため、押す・押さないの案内は書いていない。1.0.2にあった標準UIシェーダー（Super-Sampled UI）のInfoは、1.1.0では解消済み -->
 
 </div>
 </div>
