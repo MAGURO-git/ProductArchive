@@ -90,11 +90,6 @@ STEP 1で取り出した`JapanClassroom_1.1.0.unitypackage`を、プロジェク
 
 アップロードしたい時間帯のシーンを開き、VRChat SDKコントロールパネルの**Builder**タブから**Build and Upload**を実行します。
 
-!!! note "Build Panelの情報について"
-    3つのシーンとも、Build PanelはError 0件、Warning 0件、Info 1件です。Infoは、パーティクルのrollingを無効にする提案で、エラーや警告ではありません。
-
-<!-- TODO(確認): Info 1件（パーティクルのrolling無効化の提案）にAuto Fixを押した場合の挙動は未確認のため、押す・押さないの案内は書いていない。1.0.2にあった標準UIシェーダー（Super-Sampled UI）のInfoは、1.1.0では解消済み -->
-
 </div>
 </div>
 
