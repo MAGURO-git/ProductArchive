@@ -1,6 +1,6 @@
 # 無人航空機 / UAV
 
-<span class="badge badge--vrc">Unity 3D Model</span>
+<span class="badge badge--unity">Unity 3D Model</span>
 
 <div class="product-hero" markdown>
 近未来・ミリタリー系の世界観に最適な、高精細な大型無人航空機（UAV）の3Dモデルです。ランディングギア（着陸脚）の格納やプロペラ回転のアニメーション、撮影用格納庫モデルが付属します。

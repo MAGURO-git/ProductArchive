@@ -171,11 +171,20 @@
   color: var(--md-default-fg-color--light);
 }
 
-/* VRChat で使えるものは塗って目立たせる。使えないものは枠線のみ。 */
+/* 製品一覧の 1 段目（種別）は塗り。VRChat 向けはプライマリ色、Unity 汎用はニュートラル。
+   2 段目（対応環境）は枠線のみで、役割を塗りと枠で分ける。 */
 .md-typeset .badge--vrc {
   border-color: transparent;
   background: var(--md-primary-fg-color);
   color: var(--md-primary-bg-color);
+}
+
+/* プライマリ色（#546e7a）と同じ明るさの無彩に近い灰色。白文字とのコントラスト比は約 6.1:1。
+   ライト・ダークどちらの背景でも同じ値で使う。 */
+.md-typeset .badge--unity {
+  border-color: transparent;
+  background: #5d6169;
+  color: #ffffff;
 }
 
 /* 製品一覧の1件ぶん。左にサムネイル、右に説明とリンクを積む。
@@ -219,8 +228,16 @@
   }
 }
 
+/* 製品一覧の直前の注記。全製品に共通する条件（PC 専用）はカードに繰り返さず、ここへ集約する。 */
+.md-typeset .product-grid-note {
+  margin: 8px 0 16px;
+  font-size: 14px;
+  line-height: 24px;
+  color: var(--md-default-fg-color--light);
+}
+
 /* トップの製品一覧。サムネイルを主役にして、文字は製品名とバッジだけに絞る。
-   説明を各製品ページへ寄せることで、6件を1画面に収める。 */
+   説明を各製品ページへ寄せることで、7件を少ない画面数に収める。 */
 .md-typeset .product-grid {
   display: grid;
   /* rem はテーマ側で 1rem = 20px になっているため、列幅は px で指定する。
@@ -228,19 +245,13 @@
   grid-template-columns: repeat(auto-fill, minmax(176px, 1fr));
   /* 余白は 8px の倍数。列 16px、行 24px。 */
   gap: 24px 16px;
-  margin: 1em 0;
+  margin: 16px 0;
 }
 
-/* 幅 480px 以下は 2 列に固定する。製品名が 2 行になっても次の行の位置が揃うよう、
-   製品名は 2 行ぶんの高さを確保する。 */
+/* 幅 480px 以下は 2 列に固定する。余白は上と同じ（列 16px、行 24px）。 */
 @media screen and (max-width: 480px) {
   .md-typeset .product-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 16px 8px;
-  }
-
-  .md-typeset .product-card h3 {
-    min-height: 48px;
   }
 }
 
@@ -249,6 +260,31 @@
   display: flex;
   flex-direction: column;
   gap: 8px;
+}
+
+/* subgrid 非対応のブラウザでは、製品名が 2 行になっても次の段の位置が揃うよう、
+   狭い画面だけ製品名に 2 行ぶんの高さを確保する。 */
+@media screen and (max-width: 480px) {
+  .md-typeset .product-card h3 {
+    min-height: 48px;
+  }
+}
+
+/* 対応ブラウザでは、カードの 4 段（画像・製品名・種別・環境）を行のトラックに載せる。
+   同じ行のカードで製品名の行数が違っても、種別と環境の横線が揃う。
+   行ごとに高さが決まるので、1 行目に余分な空きは出ない。 */
+@supports (grid-template-rows: subgrid) {
+  .md-typeset .product-card {
+    display: grid;
+    grid-row: span 4;
+    grid-template-rows: subgrid;
+    align-items: start;
+    gap: 8px;
+  }
+
+  .md-typeset .product-card h3 {
+    min-height: 0;
+  }
 }
 
 .md-typeset .product-card > * {
@@ -277,6 +313,16 @@
   border-left: none;
 }
 
+/* 日本語を文字単位で割らず、<wbr> など決めた切れ目で折り返す。
+   切れ目がなくて枠に収まらない長い語だけ、枠内で折る。
+   テーマが .md-typeset a に word-break: break-word を指定していて、見出しだけに指定しても
+   リンク文字では継承されず「ギミ／ック」のように割れるので、a にも同じ指定をする。 */
+.md-typeset .product-card h3,
+.md-typeset .product-card h3 a {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
 /* 種別バッジと対応環境ラベルは、どちらも高さ 24px、文字 13px / 16px。
    種別は塗り、対応環境は枠線のみにして、2 行の役割を色と枠で分ける。 */
 .md-typeset .product-card > p:has(> .badge),
@@ -285,11 +331,6 @@
   flex-wrap: wrap;
   gap: 8px;
   line-height: 16px;
-}
-
-/* 枠のみの種別バッジは、枠が薄く背景との差が 3 未満になるので、文字と同じ濃さにする。 */
-.md-typeset .product-card .badge:not(.badge--vrc) {
-  border-color: var(--md-default-fg-color--light);
 }
 
 .md-typeset .product-card .badge,
