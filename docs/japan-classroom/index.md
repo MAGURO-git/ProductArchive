@@ -24,7 +24,7 @@
 
 - [VizVid](https://github.com/JLChnToZ/VVMW) — 別途導入（VPM）
 - [TextMesh Pro VRC Fallback Font JP](https://github.com/Narazaka/tmp-fallback-fonts-jp) — 別途導入（VPM）。操作メニューと出席名簿の文字に使用
-- 操作メニュー（ミラー、ポストプロセッシング、パーティクル、動画プレイヤーの切り替えとリセット）
+- 操作メニュー（ミラー、ポストプロセッシング、パーティクル、動画プレイヤー、環境音の音量、オブジェクトのリセット）
 - チョークで書ける黒板（前後2枚、チョーク入れ付き）
 - 出席名簿
 - ロッカー

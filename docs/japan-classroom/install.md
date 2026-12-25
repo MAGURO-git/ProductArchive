@@ -88,7 +88,7 @@ STEP 1で取り出した`JapanClassroom_1.1.0.unitypackage`を、プロジェク
 - `Classroom_Evening.unity`（夕方シーン）
 - `Classroom_Night.unity`（夜シーン）
 
-アップロードしたい時間帯のシーンを開き、VRChat SDKコントロールパネルの**Builder**タブから**Build and Upload**を実行します。
+アップロードしたい時間帯のシーンを開き、VRChat SDKコントロールパネルの**Builder**タブから**Build & Publish**を実行します。
 
 </div>
 </div>

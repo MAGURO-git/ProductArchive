@@ -91,7 +91,7 @@ VCC（VRChat Creator Companion）またはALCOMから、VRChatワールド用の
 
 1. UnityのPlayモード（ClientSim）に入り、スポーン位置、ライティング、ギミックの動作を確認します。
 2. 問題がなければ、VRChat SDKコントロールパネルの**Builder**タブで、ワールドのタイトル、説明文、サムネイル画像を設定します。
-3. **Build and Upload**を実行します。
+3. **Build & Publish**を実行します。
 
 </div>
 </div>

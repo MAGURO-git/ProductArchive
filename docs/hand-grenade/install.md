@@ -121,7 +121,7 @@ Projectウィンドウから `MA_GranadeGimmick` Prefabを、アバターのル�
    ![メニューのセーフティ](images/menu-safety.png)
 
 2. **PhysBoneを掴んで固定する**:
-   Gameビューで設定したPhysBoneをマウスの右クリックで掴み、そのまま左クリックして固定（Posing）します。固定と同時に手榴弾の音とエフェクトが発生すれば成功です。
+   Gameビューで設定したPhysBoneをマウスの左クリックで掴み、そのまま右クリックして固定（Posing）します。固定と同時に手榴弾の音とエフェクトが発生すれば成功です。
 
 </div>
 </div>
