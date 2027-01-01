@@ -4,13 +4,26 @@
 
 ## リフト横の画面を押しても昇降リフトが動かない
 
-原因: UdonBehaviourのAnimator参照が外れているか、Udonのコンパイルエラーが発生しています。
+原因: 操作する位置が違う、リフトが動作中、参照が外れている、コンパイルエラーのいずれかです。
 
 対処:
 
-1. `LiftDisplaySystem`のGameObjectを選択し、Inspectorの`UdonBehaviour`にMissingやエラーが出ていないか確認します。
-2. リフトの操作は、画面上部の状態文字（INACTIVE / ACTIVE）をクリックします。
-3. **VRChat SDK > Utilities > Re-compile All Program Sources**を実行して再コンパイルします。
+1. 画面から2m以内に近づき、画面上部の状態文字（INACTIVE / ACTIVE）をインタラクトします。上昇中と下降中は反応しません。
+2. Hierarchyで`SF_Room_for_VRC/Gimmick/LiftDisplaySystem`を選択します。
+3. Inspectorの`Sf Bool Anim`で、`Animator`が`LiftDisplaySystem`、`Boolean Parameter Name`が`isOpen`になっているか確認します。異なる場合は、この値に設定します。`Interaction Sound`は`None`が正しい設定です。
+4. Consoleにエラーが出ている場合は、次の「インポート後にコンパイルエラーが出る」を確認します。
+
+---
+
+## インポート後にコンパイルエラーが出る
+
+原因: 必須アセットのVizVidが導入されていません。
+
+対処:
+
+1. VCC / ALCOMで、プロジェクトに`VizVid`を導入します。手順は[導入ガイド](install.md)のSTEP 2を参照してください。
+2. Unityに戻り、Consoleのエラーが消えたことを確認します。
+3. エラーが消えてもギミックが動かない場合は、**VRChat SDK > Utilities > Re-compile All Program Sources**を実行します。
 
 ---
 
@@ -21,13 +34,13 @@
 対処:
 
 1. Hierarchyウィンドウで、展示したいオブジェクトが`DisplayObjectHERE!!　昇降するオブジェクトを子に配置`の子オブジェクト（下にインデントされた状態）になっているか確認します。
-2. 子オブジェクトになっていない場合は、ドラッグ＆ドロップで`DisplayObjectHERE!!　昇降するオブジェクトを子に配置`の下に配置します。
+2. 子オブジェクトになっていない場合は、ドラッグ＆ドロップで`DisplayObjectHERE!!　昇降するオブジェクトを子に配置`の子オブジェクトにします。
 
 ---
 
-## 旧版を導入したプロジェクトへのインポート時にアセットが重複する
+## 1.1.1以前を導入したプロジェクトへのインポート時にアセットが重複する
 
-原因: 旧版のフォルダ（`Assets/MAGURO雑貨店/`）が残っています。
+原因: 旧版のファイルが残っています。
 
 対処:
-新しいプロジェクトを作成して1.2.0をインポートしてください。手順は[導入ガイド](install.md)を参照してください。
+新しいプロジェクトを作成して、最新版をインポートしてください。手順は[導入ガイド](install.md)を参照してください。

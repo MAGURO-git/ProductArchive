@@ -19,7 +19,7 @@
 - Twitter: https://twitter.com/vr_ruriluna
 - 公式サイト: https://www.mindcorecarbon.com/
 
-このBGMを使った作品には、次のクレジットを入れてください。
+このBGMを使った作品には、次のクレジットをワールドの説明欄やワールド内に記載してください。シーン内の`BGM(Credit)`の看板には`EditorOnly`タグが付いており、アップロードしたワールドには表示されません。
 
 ```
 BGM「ProjectRemember_RememberAvaterHallBGM」 瑠璃ルナ（mindcorecarbon）
