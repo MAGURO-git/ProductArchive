@@ -1,15 +1,11 @@
 # 導入
 
-Modular Avatarを使用したアバターへの導入手順です。
+Modular Avatarを使用したアバターへの導入手順です。配置とPhysBoneの設定はセットアップウィンドウで行います。
 
 ## 準備するもの
 
 - [必要環境](index.md)を満たしたアバタープロジェクト（VCCまたはALCOM）
-- Projectウィンドウに取り込み済みの、ハンドグレネードギミックのデータ
-
-同じ手順を動画でもご確認いただけます。
-
-<https://youtu.be/VFBRsUQBYxI>
+- Projectウィンドウにインポート済みのハンドグレネードギミックのデータ
 
 <div class="step-container" markdown="1">
 
@@ -20,12 +16,7 @@ Modular Avatarを使用したアバターへの導入手順です。
 </div>
 <div class="step-body" markdown="1">
 
-VCC / ALCOMから次の2つのパッケージをアバタープロジェクトに追加します。
-
-- [Modular Avatar](https://modular-avatar.nadena.dev/ja)
-- [lilToon](https://lilxyzw.github.io/lilToon/)
-
-追加すると、ProjectウィンドウのPackagesに2つのパッケージが表示されます。
+VCCまたはALCOMから、[Modular Avatar](https://modular-avatar.nadena.dev/ja)と[lilToon](https://lilxyzw.github.io/lilToon/)をアバタープロジェクトに追加します。
 
 </div>
 </div>
@@ -33,13 +24,22 @@ VCC / ALCOMから次の2つのパッケージをアバタープロジェクト�
 <div class="step-item" markdown="1">
 <div class="step-item-head">
 <span class="step-num">STEP 2</span>
-<h3>Prefabをアバター直下に配置する</h3>
+<h3>セットアップウィンドウで設定する</h3>
 </div>
 <div class="step-body" markdown="1">
 
-Projectウィンドウから `MA_GranadeGimmick` Prefabを、アバターのルートオブジェクト直下にドラッグ＆ドロップして配置します。Hierarchyで、アバターの子オブジェクトとして表示されます。
+![セットアップウィンドウ](images/setup-window.png)
 
-![アバター直下に配置した状態](images/place-prefab.png)
+1. メニューの **Tools** > **MGR** > **ハンドグレネード セットアップ** を選びます。
+2. **アバター** を選びます。
+3. **発火に使う PhysBone** で、掴んで固定したときに爆発させたいPhysBoneを選びます。
+4. **確定する** を押します。
+
+![下のボタン](images/setup-window-buttons.png)
+
+必須アセットが足りないときはウィンドウに不足しているパッケージが表示されます。追加して **もう一度確認** を押してください。
+
+設定後に選び直したときは、もう一度 **確定する** を押すと反映されます。爆発の見た目と **掴める人** の選択、爆発の位置の調整、設定の取り除きもこのウィンドウで行います。
 
 </div>
 </div>
@@ -47,81 +47,30 @@ Projectウィンドウから `MA_GranadeGimmick` Prefabを、アバターのル�
 <div class="step-item" markdown="1">
 <div class="step-item-head">
 <span class="step-num">STEP 3</span>
-<h3>パーティクルの発生位置を調整する</h3>
-</div>
-<div class="step-body" markdown="1">
-
-配置した **`MA_GranadeGimmick` 自体のTransform**を動かして、手榴弾のエフェクトが出る位置をアバターの体格に合わせます。子オブジェクトではなく、このPrefabのルートを動かしてください。子オブジェクトは、`MA_GranadeGimmick` に合わせて一緒に移動します。
-
-</div>
-</div>
-
-<div class="step-item" markdown="1">
-<div class="step-item-head">
-<span class="step-num">STEP 4</span>
-<h3>パラメータ名をコピーする</h3>
-</div>
-<div class="step-body" markdown="1">
-
-配置した `MA_GranadeGimmick` を選択し、InspectorのMA Parametersにある**PBプレフィックス** のパラメータ名をクリップボードにコピーします。コピーすると、パラメータ名をそのまま貼り付けられます。
-
-![MA Parameters](images/ma-parameters.png)
-
-</div>
-</div>
-
-<div class="step-item" markdown="1">
-<div class="step-item-head">
-<span class="step-num">STEP 5</span>
-<h3>発火させたいPhysBoneを選ぶ</h3>
-</div>
-<div class="step-body" markdown="1">
-
-掴んで固定したときにギミックを動かしたいPhysBone（スカート、リボン、アホ毛など）を、Hierarchyで選択します。選択すると、InspectorにPhysBoneコンポーネントが表示されます。
-
-![PhysBoneを選択](images/select-physbone.png)
-
-</div>
-</div>
-
-<div class="step-item" markdown="1">
-<div class="step-item-head">
-<span class="step-num">STEP 6</span>
-<h3>PhysBoneのパラメータを設定する</h3>
-</div>
-<div class="step-body" markdown="1">
-
-選択したPhysBoneコンポーネントで、次の3項目を設定します。
-
-| 場所 | 項目 | 設定値 |
-|---|---|---|
-| **Grab & Pose** | Allow Grabbing | **True**（チェックを入れる） |
-| **Grab & Pose** | Allow Posing | **True**（チェックを入れる） |
-| **Options** | Parameter | **STEP 4でコピーしたパラメータ名を貼り付け** |
-
-![PhysBoneの設定](images/physbone-settings.png)
-
-これで設定は完了です。
-
-</div>
-</div>
-
-<div class="step-item" markdown="1">
-<div class="step-item-head">
-<span class="step-num">STEP 7</span>
-<h3>Playモードで動作を確認する</h3>
+<h3>動作を確認する</h3>
 </div>
 <div class="step-body" markdown="1">
 
 !!! warning "周囲の環境に配慮してください"
-    音と光のエフェクトが発生します。周囲の迷惑にならない範囲でご使用ください。使い終わったらメニューの `HandGrenade_ON` をOFFに戻しておくことを推奨します。
+    音と光のエフェクトが発生します。周囲の迷惑にならない範囲でご使用ください。使い終わったらエクスプレッションメニューの `HandGrenade_ON` をOFFに戻しておくことを推奨します。
 
-1. **セーフティを解除する**:
-   アバターのエクスプレッションメニューから `HandGrenade_ON` をONにします（誤操作防止のため初期状態はOFFです）。
-   ![メニューのセーフティ](images/menu-safety.png)
+**Unityで確認する**
 
-2. **PhysBoneを掴んで固定する**:
-   Gameビューで設定したPhysBoneをマウスの左クリックで掴み、そのまま右クリックして固定（Posing）します。固定と同時に手榴弾の音とエフェクトが発生すれば成功です。
+1. **確認用の床を追加** を押します。床がないと飛び出した本体が落ちていき、跳ね返る様子を確認できません。
+2. Playモードにします。
+3. Gesture Managerでエクスプレッションメニューの `HandGrenade_ON` をONにします。
+4. GameビューのPhysBone上でマウスの左ボタンを押し続けて掴みます。押したまま右ボタンをクリックすると固定（Posing）されます。
+5. 手榴弾が飛び出し、約3秒後に爆発すれば成功です。
+6. **確認用の床を削除** を押します。床はアップロードに含まれません。
+
+掴む操作はVRChat SDKの機能で、Gesture Managerの機能ではありません。
+
+**VRChatで確認する**
+
+アップロードしたアバターを着て、`HandGrenade_ON` をONにし、PhysBoneを掴んで固定します。
+
+!!! note "PhysBoneを固定したまま `HandGrenade_ON` をONにしない"
+    固定中にONにすると、その場で発火します。PhysBoneを離してからONにしてください。
 
 </div>
 </div>
