@@ -76,7 +76,7 @@ STEP 1で取り出した`JapanClassroom_1.2.0.unitypackage`をプロジェクト
     1.1.0を導入したプロジェクトには上書きでインポートできます。`Assets/MGR/JapanClassroom`にある同名のファイルは、シーンやPrefabに加えた変更も含めて1.2.0の内容に置き換わります。
 
     1. プロジェクトをバックアップします。
-    2. 変更したシーンを残す場合はシーンを複製し、`Assets/MGR/JapanClassroom`の外に保存します。
+    2. 変更したシーンやPrefabを残す場合は複製し、`Assets/MGR/JapanClassroom`の外に保存します。
     3. `JapanClassroom_1.2.0.unitypackage`をインポートします。
     4. 1.1.0のシーンを複製して使う場合は、操作メニューの**Time Of Day**を設定します。設定方法は[ギミック一覧](gimmicks.md#time-of-day)を参照してください。
 

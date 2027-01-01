@@ -1,6 +1,6 @@
 # 夕方シーンの光調整
 
-夕方シーン（`Classroom_Evening.unity`）の西日の角度と、窓から差し込むライトシャフト（光条）を調整する手順です。
+夕方シーン（`Classroom_Evening.unity`）の西日の角度と窓から差し込むライトシャフトを調整する手順です。
 
 ---
 
@@ -12,7 +12,7 @@ Hierarchyの`Sun`（Directional Light）を選択して調整します。
 |---|---|
 | Color | 光の色。赤みやオレンジを強めると夕景の印象が強くなります。 |
 | Intensity | 光の強さ |
-| Rotation | 光が差し込む角度。変えると影の向きも変わります。 |
+| TransformのRotation | 光が差し込む角度。変えると影の向きも変わります。 |
 
 !!! note "変更後はライトを再ベイクします"
     ベイク済みの間接光はパラメータを変えても更新されません。変更後に**Window > Rendering > Lighting**の**Generate Lighting**で再ベイクします。
@@ -25,5 +25,5 @@ Hierarchyの`LightShaft`の子オブジェクト（`Particle System`、`Particle
 
 | パラメータ | 内容 |
 |---|---|
-| Rotation | 光の筋の向き。`Sun`の向きに近づけると自然な光の筋になります。 |
+| TransformのRotation | 光の筋の向き。`Sun`の向きに近づけると自然な光の筋になります。 |
 | 色のアルファ | 光の筋の濃さ。Particle Systemの色（Start Color、Color over Lifetime）のアルファで調整します。 |
