@@ -21,7 +21,7 @@
 
 1. **MGR > Japan Classroom > Check prerequisites**を実行し、表示された内容に従います。
 2. 未導入の場合は、[導入ガイド](install.md)のSTEP 2の手順で導入します。
-3. **Tools > TextMesh Pro VRC Fallback Font JP を設定**を実行します。
+3. **Tools > TextMesh Pro VRC Fallback Font JPを設定**を実行します。
 
 ---
 

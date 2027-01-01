@@ -50,7 +50,7 @@ TextMesh Pro VRC Fallback Font JPは、次の手順で導入します。
 1. ブラウザで<https://vpm.narazaka.net/>を開き、**Add to VCC**を押してリポジトリを追加します。ALCOMを使う場合は、同じリポジトリをALCOMに追加します。
 2. プロジェクトのManage Packagesで、`TextMesh Pro VRC Fallback Font JP`を追加します。
 3. Unityでプロジェクトを開き、**Window > TextMeshPro > Import TMP Essential Resources**を実行します。
-4. **Tools > TextMesh Pro VRC Fallback Font JP を設定**を実行します。
+4. **Tools > TextMesh Pro VRC Fallback Font JPを設定**を実行します。
 
 必須アセットが導入できているかは、STEP 3のインポート後に、**MGR > Japan Classroom > Check prerequisites**で確認できます。
 
