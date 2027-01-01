@@ -79,6 +79,7 @@ STEP 1で取り出した`JapanClassroom_1.2.0.unitypackage`をプロジェクト
     2. 変更したシーンやPrefabを残す場合は複製し、`Assets/MGR/JapanClassroom`の外に保存します。
     3. `JapanClassroom_1.2.0.unitypackage`をインポートします。
     4. 1.1.0のシーンを複製して使う場合は、操作メニューの**Time Of Day**を設定します。設定方法は[ギミック一覧](gimmicks.md#time-of-day)を参照してください。
+    5. 1.1.0の夜のシーンを複製して使っている場合は、1.2.0の`Classroom_Night.unity`を複製し直し、変更した内容を移します。1.2.0では夜のライトと露出を調整しました。1.1.0の複製をそのまま使うと、操作メニューが暗く表示されます。Post-processingをOFFにして照明をすべて点けると、画面が白飛びします。
 
 </div>
 </div>

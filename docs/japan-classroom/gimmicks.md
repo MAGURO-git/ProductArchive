@@ -10,7 +10,7 @@
 |---|:---:|---|:---:|
 | **Mirror (HQ)** | OFF | 背景も映すミラーを表示します。ONにするとMirror (LQ)はOFFになります。 | ローカル |
 | **Mirror (LQ)** | OFF | プレイヤーだけを映すミラーを表示します。ONにするとMirror (HQ)はOFFになります。 | ローカル |
-| **Post-processing** | ON | 色調補正、Bloom、自動露出のON/OFFを切り替えます。 | ローカル |
+| **Post-processing** | ON | 色調補正（Color Grading）、Bloom、自動露出（Auto Exposure）のON/OFFを切り替えます。夜のシーンでOFFにしたときに無効になるのはBloomと自動露出だけで、色調補正は常に有効です。 | ローカル |
 | **Particles** | ON | 窓から差し込む光の中に舞う埃のパーティクルのON/OFFを切り替えます。 | ローカル |
 | **VideoPlayer** | OFF | ビデオプレイヤーの画面とプロジェクターの光を表示します。もう一度押すと消えます。 | ローカル。動画の同期はVizVidに準拠 |
 | **Ambient Sound** | 100% | 屋外環境音とエアコンの音量を`Off`または`10%`〜`100%`の11段階（10%刻み）で調整します。 | ローカル |
