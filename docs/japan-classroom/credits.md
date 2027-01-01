@@ -4,7 +4,7 @@
 |---|---|---|
 | VizVid | [JLChnToZ/VVMW](https://github.com/JLChnToZ/VVMW) | 必要（同梱していません） |
 | TextMesh Pro VRC Fallback Font JP（Narazaka） | [Narazaka/tmp-fallback-fonts-jp](https://github.com/Narazaka/tmp-fallback-fonts-jp) | 必要（同梱していません） |
-| 【無料】オブジェクトリセットギミック（#たくあん屋） | [BOOTH](https://booth.pm/ja/items/4490020) | 不要 |
+| 【無料】オブジェクトリセットギミック（#たくあん屋） | [BOOTH](https://booth.pm/ja/items/4490020) | 不要（同梱していません） |
 | アズキド時計（UDON, VRChat）（Wmup） | [BOOTH](https://booth.pm/ja/items/2225650) | 不要 |
 | VRCPlayersOnlyMirror（背景なし）（temporal） | [BOOTH](https://booth.pm/ja/items/2685621) | 不要 |
 | M+ Rounded 1c（フォント。The Rounded M+ Project Authors） | [Google Fonts](https://fonts.google.com/specimen/M+PLUS+Rounded+1c) | 不要 |
@@ -20,9 +20,9 @@
 
 同梱しているフォント（M+ Rounded 1c）は、SIL Open Font License 1.1で提供されています。
 
-ライセンス全文は、同梱の`ASSETS_LICENSES.txt`に記載しています。使用アセットの一覧も同じファイルに掲載しています。フォントの全文は、`Font`フォルダの`LICENSE_OFL.txt`にもあります。
+ライセンス全文は、同梱の`ASSETS_LICENSES.txt`に記載しています。使用アセットの一覧も同じファイルに掲載しています。フォントのライセンス全文は、`Font`フォルダの`LICENSE_OFL.txt`にもあります。
 
-効果音・環境音は、Stable Audio 3（Stability AI）で生成した音源、またはその加工と、自作の合成音です。
+効果音・環境音は、Stable Audio 3（Stability AI）で生成した音源、それを加工した音源、自作の合成音です。
 
 Powered by Stability AI
 

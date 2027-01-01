@@ -24,14 +24,14 @@ BOOTHからダウンロードしたzipを展開し、`JapanClassroom_1.2.0.unity
 <div class="step-item" markdown="1">
 <div class="step-item-head">
 <span class="step-num">STEP 2</span>
-<h3>プロジェクト作成と必須アセットの導入</h3>
+<h3>プロジェクトを作成し、必須アセットを導入する</h3>
 </div>
 <div class="step-body" markdown="1">
 
 VCC / ALCOMからUnity 2022.3.22f1でVRChatワールド用の新規プロジェクトを作成します。
 Manage Packagesで`VRChat SDK - Worlds`のバージョンが3.10.6と異なる場合は、3.10.6に合わせてください。
 
-次の必須アセットを導入します。
+次の必須アセットを、STEP 3のインポートより先に導入します。
 
 | アセット | 用途 | 入手先 |
 |---|---|---|
@@ -45,14 +45,14 @@ Manage Packagesで`VRChat SDK - Worlds`のバージョンが3.10.6と異なる�
 
 動作確認済みのバージョンは、VizVidが1.8.2、TextMesh Pro VRC Fallback Font JPが1.0.2です。
 
-TextMesh Pro VRC Fallback Font JPは、次の手順で導入します。unitypackageのインポートより先に行ってください。
+TextMesh Pro VRC Fallback Font JPは、次の手順で導入します。
 
 1. ブラウザで<https://vpm.narazaka.net/>を開き、**Add to VCC**を押してリポジトリを追加します。ALCOMを使う場合は、同じリポジトリをALCOMに追加します。
 2. プロジェクトのManage Packagesで、`TextMesh Pro VRC Fallback Font JP`を追加します。
 3. Unityでプロジェクトを開き、**Window > TextMeshPro > Import TMP Essential Resources**を実行します。
 4. **Tools > TextMesh Pro VRC Fallback Font JP を設定**を実行します。
 
-導入できているかは、**MGR > Japan Classroom > Check prerequisites**で確認できます（unitypackageのインポート後に使えます）。
+必須アセットが導入できているかは、STEP 3のインポート後に、**MGR > Japan Classroom > Check prerequisites**で確認できます。
 
 !!! warning "旧版を導入済みの場合"
     旧版（1.0.1以前）を導入したプロジェクトには上書きせず、新しいプロジェクトにインポートしてください（上書きすると旧版の不要ファイルが残ります）。やむを得ず旧版のプロジェクトを使う場合は、先に`Assets/MGR/JapanClassroom`を削除してからインポートします。
@@ -70,7 +70,7 @@ TextMesh Pro VRC Fallback Font JPは、次の手順で導入します。unitypac
 STEP 1で取り出した`JapanClassroom_1.2.0.unitypackage`を、プロジェクトにインポートします。
 インポートのダイアログでは、すべて選択したまま**Import**を押します。
 
-取り込みにかかる時間の目安は約8分です（制作時のPCでのクリーンインポートの実測は484秒。お使いの環境によって前後します）。
+インポートにかかる時間の目安は約8分です（制作時のPCでのクリーンインポートの実測は484秒。お使いの環境によって前後します）。
 
 !!! warning "1.1.0から更新する場合"
     1.1.0を導入したプロジェクトには、上書きでインポートできます。`Assets/MGR/JapanClassroom`にある同名のファイルは、シーンやPrefabに加えた変更も含めて1.2.0の内容に置き換わります。
