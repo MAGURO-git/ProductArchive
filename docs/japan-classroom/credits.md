@@ -16,13 +16,13 @@
 
 ## ライセンス表記
 
-同梱しているVRCPlayersOnlyMirrorは、MIT Licenseで提供されています（Copyright (c) 2021 Temporal）。
+同梱しているVRCPlayersOnlyMirrorはMIT Licenseで提供されています（Copyright (c) 2021 Temporal）。
 
-同梱しているフォント（M+ Rounded 1c）は、SIL Open Font License 1.1で提供されています。
+同梱しているフォント（M+ Rounded 1c）はSIL Open Font License 1.1で提供されています。
 
-ライセンス全文は、同梱の`ASSETS_LICENSES.txt`に記載しています。使用アセットの一覧も同じファイルに掲載しています。フォントのライセンス全文は、`Font`フォルダの`LICENSE_OFL.txt`にもあります。
+ライセンス全文は同梱の`ASSETS_LICENSES.txt`に記載しています。使用アセットの一覧も同じファイルに掲載しています。フォントのライセンス全文は`Font`フォルダの`LICENSE_OFL.txt`にもあります。
 
-効果音・環境音は、Stable Audio 3（Stability AI）で生成した音源、それを加工した音源、自作の合成音です。
+効果音・環境音はStable Audio 3（Stability AI）で生成した音源、それを加工した音源、自作の合成音です。
 
 Powered by Stability AI
 
