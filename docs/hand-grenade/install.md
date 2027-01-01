@@ -16,7 +16,7 @@ Modular Avatarを使用したアバターへの導入手順です。配置とPhy
 </div>
 <div class="step-body" markdown="1">
 
-VCCまたはALCOMから、[Modular Avatar](https://modular-avatar.nadena.dev/ja)と[lilToon](https://lilxyzw.github.io/lilToon/)をアバタープロジェクトに追加します。
+VCCまたはALCOMから[Modular Avatar](https://modular-avatar.nadena.dev/ja)と[lilToon](https://lilxyzw.github.io/lilToon/)をアバタープロジェクトに追加します。
 
 </div>
 </div>
@@ -32,14 +32,14 @@ VCCまたはALCOMから、[Modular Avatar](https://modular-avatar.nadena.dev/ja)
 
 1. メニューの **Tools** > **MGR** > **ハンドグレネード セットアップ** を選びます。
 2. **アバター** を選びます。
-3. **発火に使う PhysBone** で、掴んで固定したときに爆発させたいPhysBoneを選びます。
+3. **発火に使う PhysBone** で、掴んで固定したときに爆発させたいPhysBoneを選びます。Hierarchyからウィンドウへのドラッグ＆ドロップでも追加できます。
 4. **確定する** を押します。
 
 ![下のボタン](images/setup-window-buttons.png)
 
 必須アセットが足りないときはウィンドウに不足しているパッケージが表示されます。追加して **もう一度確認** を押してください。
 
-設定後に選び直したときは、もう一度 **確定する** を押すと反映されます。爆発の見た目と **掴める人** の選択、爆発の位置の調整、設定の取り除きもこのウィンドウで行います。
+設定後に選び直したときはもう一度 **確定する** を押すと反映されます。爆発の見た目と **掴める人** の選択、爆発の位置の調整、設定の取り除きもこのウィンドウで行います。
 
 </div>
 </div>
@@ -70,7 +70,7 @@ VCCまたはALCOMから、[Modular Avatar](https://modular-avatar.nadena.dev/ja)
 アップロードしたアバターを着て、`HandGrenade_ON` をONにし、PhysBoneを掴んで固定します。
 
 !!! note "PhysBoneを固定したまま `HandGrenade_ON` をONにしない"
-    固定中にONにすると、その場で発火します。PhysBoneを離してからONにしてください。
+    固定中にONにするとその場で発火します。PhysBoneを離してからONにしてください。
 
 </div>
 </div>

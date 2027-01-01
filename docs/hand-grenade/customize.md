@@ -8,7 +8,7 @@
 
 - **標準** は1.0.0と同じ見た目です。
 - 煙の量は変えられません。
-- ウィンドウの警告は、選んだ見た目でVRChat SDKのパフォーマンスランクの上限（Poor）を超えるときだけ表示されます。標準の見た目ですでに超えている項目は表示されません。標準の見た目ではPCでMesh Particleのポリゴン数が上限（5,000）を超えます（VRChat SDKの集計は21,360）。Android向けにビルドするときは、Particle Systemsの数とMax Particlesの合計も上限を超えます。どちらも1.0.0から変わりません。
+- ウィンドウの警告は選んだ見た目でVRChat SDKのパフォーマンスランクの上限（Poor）を超えるときだけ表示されます。標準の見た目ですでに超えている項目は表示されません。標準の見た目ではPCでMesh Particleのポリゴン数が上限（5,000）を超えます（VRChat SDKの集計は21,360）。Android向けにビルドするときはParticle Systemsの数とMax Particlesの合計も上限を超えます。どちらも1.0.0から変わりません。
 
 ---
 
@@ -16,10 +16,10 @@
 
 1. セットアップウィンドウの **位置を調整** を押します。
 2. Sceneビューで `MA_GranadeGimmick` のTransformの **Position** を動かしてアバターの体格に合わせます。
-3. エフェクト全体の大きさを変えたいときは、**Scale** を `0.8` や `1.2` などに変えます。
+3. エフェクト全体の大きさを変えたいときは **Scale** を `0.8` や `1.2` などに変えます。
 
 !!! note "Scaleで変わらないもの"
-    煙と火の粉のパーティクルの大きさは、Scaleを変えても変わりません。変えたいときは `SmokeEffect` と `Embers` のParticle Systemでサイズを直接変えてください。
+    煙と火の粉のパーティクルの大きさはScaleを変えても変わりません。変えたいときは `SmokeEffect` と `Embers` のParticle Systemでサイズを直接変えてください。
 
 ---
 
@@ -27,4 +27,4 @@
 
 1. `MA_GranadeGimmick` の子オブジェクトにある `AudioSource`（爆発SE用）を選びます。
 2. Inspectorの **Volume** を下げます。
-3. 音が届く距離を縮めたいときは、同じオブジェクトの **VRC Spatial Audio Source** の **Far** を小さくします（標準50 m）。VRChatは **Far** を使うため、AudioSourceの **Max Distance** を変えても音が届く距離は変わりません。
+3. 音が届く距離を縮めたいときは同じオブジェクトの **VRC Spatial Audio Source** の **Far** を小さくします（標準50 m）。VRChatは **Far** を使うため、AudioSourceの **Max Distance** を変えても音が届く距離は変わりません。

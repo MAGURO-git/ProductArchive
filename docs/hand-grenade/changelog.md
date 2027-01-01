@@ -19,7 +19,7 @@
 変更:
 
 - 配置したときの初期位置をアバターの足元から腰の高さに変えました。セットアップウィンドウを使うときだけ変わります。
-- PrefabのMA Parametersで、PBプレフィックスの行（`HandGrenade_IsPosed`）の内部値のチェックを外しました。Modular Avatarの新しい版でもPhysBoneを固定すると発火します。
+- PrefabのMA Parametersで、PBプレフィックスの行（`HandGrenade_IsPosed`）の内部値のチェックを外しました。Modular Avatarの新しいバージョンでもPhysBoneを固定すると発火します。
 - マニュアルをセットアップウィンドウ中心に書き直しました。手作業でPrefabの値を設定する手順は取り除いています。PhysBoneのParameterに入力する値は `HandGrenade` です。1.0.0のマニュアルにあったMA ParametersのPBプレフィックスをコピーする手順は不要になりました。
 - マニュアルに次の内容を追記しました。AudioSourceの **Max Distance** では音の届く距離、Scaleでは煙と火の粉のパーティクルの大きさが変わりません。PhysBoneを固定したまま `HandGrenade_ON` をONにすると発火します。
 
