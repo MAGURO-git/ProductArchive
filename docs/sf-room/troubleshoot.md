@@ -9,8 +9,8 @@
 対処:
 
 1. 画面から2m以内に近づき、画面上部の状態文字（INACTIVE / ACTIVE）をインタラクトします。上昇中と下降中は反応しません。
-2. Hierarchyで`SF_Room_for_VRC/Gimmick/LiftDisplaySystem`を選択します。
-3. Inspectorの`Sf Bool Anim`で、`Animator`が`LiftDisplaySystem`、`Boolean Parameter Name`が`isOpen`になっているか確認します。異なる場合は、この値に設定します。`Interaction Sound`は`None`が正しい設定です。
+2. それでも動かない場合は、Hierarchyで`SF_Room_for_VRC/Gimmick/LiftDisplaySystem`を選択します。
+3. Inspectorの`Sf Bool Anim`で、`Animator`が`LiftDisplaySystem`、`Boolean Parameter Name`が`isOpen`になっているか確認します。異なる場合はそれぞれこの値に設定します。`Interaction Sound`は`None`が正しい設定です。
 4. Consoleにエラーが出ている場合は、次の「インポート後にコンパイルエラーが出る」を確認します。
 
 ---
@@ -21,7 +21,7 @@
 
 対処:
 
-1. VCC / ALCOMで、プロジェクトに`VizVid`を導入します。手順は[導入ガイド](install.md)のSTEP 2を参照してください。
+1. VCC / ALCOMでプロジェクトに`VizVid`を導入します。手順は[導入ガイド](install.md)のSTEP 2を参照してください。
 2. Unityに戻り、Consoleのエラーが消えたことを確認します。
 3. エラーが消えてもギミックが動かない場合は、**VRChat SDK > Utilities > Re-compile All Program Sources**を実行します。
 
@@ -29,12 +29,12 @@
 
 ## 展示したアバターやモデルが昇降リフトと一緒に動かない
 
-原因: 展示オブジェクトが、`DisplayObjectHERE!!　昇降するオブジェクトを子に配置`の子オブジェクトになっていません。
+原因: 展示オブジェクトが`DisplayObjectHERE!!　昇降するオブジェクトを子に配置`の子オブジェクトになっていません。
 
 対処:
 
-1. Hierarchyウィンドウで、展示したいオブジェクトが`DisplayObjectHERE!!　昇降するオブジェクトを子に配置`の子オブジェクト（下にインデントされた状態）になっているか確認します。
-2. 子オブジェクトになっていない場合は、ドラッグ＆ドロップで`DisplayObjectHERE!!　昇降するオブジェクトを子に配置`の子オブジェクトにします。
+1. Hierarchyで展示オブジェクトが`DisplayObjectHERE!!　昇降するオブジェクトを子に配置`の子オブジェクト（下にインデントされた状態）になっているか確認します。
+2. 子オブジェクトになっていない場合は、ドラッグ＆ドロップで子オブジェクトにします。
 
 ---
 
@@ -43,4 +43,5 @@
 原因: 旧版のファイルが残っています。
 
 対処:
-新しいプロジェクトを作成して、最新版をインポートしてください。手順は[導入ガイド](install.md)を参照してください。
+
+新しいプロジェクトを作成して最新版をインポートしてください。手順は[導入ガイド](install.md)を参照してください。

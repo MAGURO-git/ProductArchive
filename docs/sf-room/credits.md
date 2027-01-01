@@ -12,14 +12,14 @@
 
 ## BGMのクレジット
 
-利用条件は、同梱の`BGM_瑠璃ルナ/BOOTH_terms_1826356.txt`と配布元のBOOTHページに従います。協力者のクレジットは、配布元の[商品ページ](https://ruriluna.booth.pm/items/1826356)に記載があります。
+利用条件は同梱の`BGM_瑠璃ルナ/BOOTH_terms_1826356.txt`と配布元の[商品ページ](https://ruriluna.booth.pm/items/1826356)に従います。協力者のクレジットも商品ページに記載されています。
 
 - 曲名: ProjectRemember_RememberAvaterHallBGM
 - 作曲者: 瑠璃ルナ
 - Twitter: https://twitter.com/vr_ruriluna
 - 公式サイト: https://www.mindcorecarbon.com/
 
-このBGMを使った作品には、次のクレジットをワールドの説明欄やワールド内に記載してください。シーン内の`BGM(Credit)`の看板には`EditorOnly`タグが付いており、アップロードしたワールドには表示されません。
+このBGMを使った作品では次のクレジットをワールドの説明欄やワールド内に記載してください。シーン内の`BGM(Credit)`の看板には`EditorOnly`タグが付いており、アップロードしたワールドには表示されません。
 
 ```
 BGM「ProjectRemember_RememberAvaterHallBGM」 瑠璃ルナ（mindcorecarbon）
@@ -50,9 +50,9 @@ OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
 DEALINGS IN THE SOFTWARE.
 ```
 
-同梱しているフォント（Exo、M+ Rounded 1c、Michroma）は、SIL Open Font License 1.1で提供されています。ライセンス全文は、同梱の`ASSETS_LICENSES.txt`と`fonts`フォルダの`LICENSE_OFL.txt`に記載しています。Michromaの全文は、`LICENSE_OFL_Michroma.txt`にもあります。
+同梱しているフォント（Exo、M+ Rounded 1c、Michroma）はSIL Open Font License 1.1で提供されています。ライセンス全文は同梱の`ASSETS_LICENSES.txt`と`fonts`フォルダの`LICENSE_OFL.txt`に記載しています。Michromaの全文は同じフォルダの`LICENSE_OFL_Michroma.txt`にもあります。
 
-効果音は、Stable Audio 3（Stability AI）で生成した音源、またはその加工です。
+効果音はStable Audio 3（Stability AI）で生成した音源、またはそれを加工したものです。
 
 Powered by Stability AI
 

@@ -27,15 +27,15 @@ BOOTHからダウンロードしたzipを展開し、`SF-Room_for_VRC_1.2.1.unit
 VCC / ALCOMからUnity 2022.3.22f1でVRChatワールド用の新規プロジェクトを作成します。
 Manage Packagesで`VRChat SDK - Worlds`のバージョンが3.10.6と異なる場合は、3.10.6に合わせてください。
 
-次に、ビデオプレイヤー[VizVid](https://github.com/JLChnToZ/VVMW)をVPMで導入します。
+次にビデオプレイヤー[VizVid](https://github.com/JLChnToZ/VVMW)をVPMで導入します。
 
-1. VCC / ALCOMの設定（Settings）にあるPackagesのAdd Repositoryで、`https://xtlcdn.github.io/vpm/index.json`を追加します。
-2. プロジェクトのManage Packagesで、`VizVid`を追加します。
+1. VCC / ALCOMの設定（Settings）にあるPackagesのAdd Repositoryで`https://xtlcdn.github.io/vpm/index.json`を追加します。
+2. プロジェクトのManage Packagesで`VizVid`を追加します。
 
 動作確認済みのバージョンは1.8.3です。
 
 !!! warning "1.1.1以前を導入済みの場合"
-    1.1.1以前を導入したプロジェクトには上書きせず、新しいプロジェクトにインポートしてください。上書きすると、旧版の不要ファイルが残ります。やむを得ず同じプロジェクトを使う場合は、先に次のフォルダを削除します。版によっては、無いフォルダもあります。
+    1.1.1以前を導入したプロジェクトには上書きせず、新しいプロジェクトにインポートしてください。上書きすると旧版の不要ファイルが残ります。やむを得ず同じプロジェクトを使う場合は、先に次のフォルダを削除します。版によっては無いフォルダもあります。
 
     - `Assets/MGR/SF-Room`
     - `Assets/MAGURO雑貨店`
@@ -52,7 +52,7 @@ Manage Packagesで`VRChat SDK - Worlds`のバージョンが3.10.6と異なる�
 <div class="step-body" markdown="1">
 
 作成したプロジェクトをUnityで開き、STEP 1で取り出した`SF-Room_for_VRC_1.2.1.unitypackage`をインポートします。
-インポートのダイアログでは、すべて選択したまま**Import**を押します。取り込みには約4分かかります。
+インポートのダイアログではすべて選択したまま**Import**を押します。インポートには約4分かかります。
 
 </div>
 </div>
@@ -69,10 +69,10 @@ TMP Importerのウィンドウが表示されたら、**Import TMP Essentials**�
 Playモードで動作を確認した後、VRChat SDKコントロールパネルからアップロードします。
 
 !!! note "BGMのクレジット"
-    同梱のBGMを使う場合は、[使用アセット](credits.md)にあるクレジットをワールドの説明欄などに記載してください。シーン内の`BGM(Credit)`の看板は、アップロードしたワールドには表示されません。
+    同梱のBGMを使う場合は、[使用アセット](credits.md)にあるクレジットをワールドの説明欄などに記載してください。シーン内の`BGM(Credit)`の看板はアップロードしたワールドには表示されません。
 
-!!! note "Build Panelの情報について"
-    Build PanelのInfoに、床ガラスのテクスチャ3枚のmipmap設定（Box filter→Kaiser filter）の項目が表示されることがあります。**Auto Fix**で変更できますが、そのままでもアップロードできます。
+!!! note "Build Panelの情報"
+    Build PanelのInfoに床ガラスのテクスチャ3枚のmipmap設定（Box filter→Kaiser filter）の項目が表示されることがあります。**Auto Fix**で変更できますが、そのままでもアップロードできます。
 
 </div>
 </div>
@@ -81,7 +81,7 @@ Playモードで動作を確認した後、VRChat SDKコントロールパネル
 
 ## 1.2.0から更新する
 
-1.2.0を導入したプロジェクトには、1.2.1を上書きでインポートできます。必要なWorlds SDKとVizVidのバージョンは、1.2.0から変わっていません。
+1.2.0を導入したプロジェクトには1.2.1を上書きでインポートできます。必要なWorlds SDKとVizVidのバージョンは1.2.0から変わっていません。
 
 !!! warning "上書きで失われる変更"
     - `SF-Room_for_VRC.unity`: 配置した展示物やBlueprint IDなどの変更が失われます。編集している場合は、手順3で`scene`フォルダを除外してください。
