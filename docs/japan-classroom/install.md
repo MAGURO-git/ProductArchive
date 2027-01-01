@@ -16,7 +16,7 @@ Japan Classroomのワールドプロジェクトを作成し、VRChatへアッ�
 </div>
 <div class="step-body" markdown="1">
 
-BOOTHからダウンロードしたzipを展開し、`JapanClassroom_1.1.0.unitypackage`を取り出します。
+BOOTHからダウンロードしたzipを展開し、`JapanClassroom_1.2.0.unitypackage`を取り出します。
 
 </div>
 </div>
@@ -67,10 +67,18 @@ TextMesh Pro VRC Fallback Font JPは、次の手順で導入します。unitypac
 </div>
 <div class="step-body" markdown="1">
 
-STEP 1で取り出した`JapanClassroom_1.1.0.unitypackage`を、プロジェクトにインポートします。
+STEP 1で取り出した`JapanClassroom_1.2.0.unitypackage`を、プロジェクトにインポートします。
 インポートのダイアログでは、すべて選択したまま**Import**を押します。
 
 取り込みにかかる時間の目安は約8分です（制作時のPCでのクリーンインポートの実測は484秒。お使いの環境によって前後します）。
+
+!!! warning "1.1.0から更新する場合"
+    1.1.0を導入したプロジェクトには、上書きでインポートできます。`Assets/MGR/JapanClassroom`にある同名のファイルは、シーンやPrefabに加えた変更も含めて1.2.0の内容に置き換わります。
+
+    1. プロジェクトをバックアップします。
+    2. 変更したシーンを残す場合は、シーンを複製し、`Assets/MGR/JapanClassroom`の外に保存します。
+    3. `JapanClassroom_1.2.0.unitypackage`をインポートします。
+    4. 1.1.0のシーンを複製して使う場合は、操作メニューの**Time Of Day**を設定します。設定方法は[ギミック一覧](gimmicks.md#time-of-day)を参照してください。
 
 </div>
 </div>
